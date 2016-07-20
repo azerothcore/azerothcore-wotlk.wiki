@@ -1,12 +1,12 @@
-# 1) Installing the requirements
+## 1) Installing the requirements
 
 Make sure your system fits with the [requirements](https://github.com/AzerothCore/azerothcore-wotlk/wiki/Requirements).
 
-# 2) Getting the source files
+## 2) Getting the source files
 
 `git clone git@github.com:AzerothCore/azerothcore-wotlk.git azerothcore`
 
-# 3) Compiling
+## 3) Compiling
 
 `cd azerothcore`
 
@@ -22,18 +22,18 @@ Replace 4 with the number of threads that you want to execute:
 
 `make install`
 
-# 3) Setting the configuration files
+## 4) Setting the configuration files
 
 TODO
 
-# 5) Download the data files
+## 5) Download the data files
 
 TODO
 
-# 6) Setting up the database
+## 6) Setting up the database
 
 TODO
 
-# 7) Starting the servers
+## 7) Starting the servers
 
 TODO
