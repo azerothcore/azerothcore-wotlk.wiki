@@ -103,7 +103,7 @@ it will generate the databases under the `/data/sql/databases/` directory of you
 
 ### Import the SQL dumps
 
-Import the generated databases
+Using your MySQL client tool, import the generated SQL dumps:
 
 - `auth.sql` to your `auth` database
 
