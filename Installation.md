@@ -54,8 +54,37 @@ Download [this archive](https://mega.nz/#F!FMYzASKA!M-RY7OgXUR0nhWpnPKwusg). It 
 
 ## 6) Setting up the database
 
-TODO
+### MySQL client tool
+
+In order to set up your database, you can use whatever MySQL client you like. Some examples are [HeidiSQL](http://www.heidisql.com/download.php), [SequelPro](http://www.sequelpro.com/) and [phpMyAdmin](https://www.phpmyadmin.net/).
+
+We will assume that you already know how to perform the basic tasks like creating a new database, selecting a database and importing a SQL dump file. If you don't, don't worry: it's very easy and you will find a lot of guides on Google, whatever MySQL client tool you're using.
+
+### Creating the databases
+
+Create three empty databases:
+
+- `world`
+- `characters`
+- `auth`
+
+if, for some reasons, you decide to name them differently, remember to edit your `authserver.conf` and `worldserver.conf` accordingly.
 
 ## 7) Starting the servers
+
+### GNU/Linux and Mac OS X
+
+Open 2 terminal windows (or terminal tabs) and move to the `bin` directory of your azeroth server (for example `/home/youruser/azeroth-server/bin`), 
+
+then in one window/tab type:
+
+`./authserver`
+
+in the other one:
+
+`./worldserver`
+
+
+### Windows
 
 TODO
