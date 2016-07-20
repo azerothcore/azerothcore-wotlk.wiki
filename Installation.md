@@ -24,7 +24,7 @@ Replace `4` with the number of threads that you want to execute:
 
 ## 4) Setting the configuration files
 
-Inside the folder where you installed the binaries (e.g. `/home/youruser/azeroth-server/`), open the `/etc` folder, then:
+Inside the directory where you installed the binaries (e.g. `/home/youruser/azeroth-server/`), open the `/etc` directory, then:
 
 - copy the file `authserver.conf.dist` and rename it to `authserver.conf`
 - copy the file `worldserver.conf.dist` and rename it to `worldserver.conf`
@@ -48,7 +48,9 @@ replacing `/home/youruser/azeroth-server` with the path where you installed the 
 
 ## 5) Download the data files
 
-TODO
+Go to the directory of your azeroth server (e.g. `/home/youruser/azeroth-server`) and create a new directory named `data`
+
+Download [this archive](https://mega.nz/#F!FMYzASKA!M-RY7OgXUR0nhWpnPKwusg). It contains several archives, extract all of them placing the extracted `dbc`, `maps`, `mmaps`, `vmaps` directories inside the data directory.
 
 ## 6) Setting up the database
 
