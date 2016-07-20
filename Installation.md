@@ -37,7 +37,14 @@ Open both `authserver.conf` and `worldserver.conf` files and go to the `MYSQL SE
 
 `CharacterDatabaseInfo = "127.0.0.1;3306;root;your_password;characters"`
 
-replacing `your_password` with the password of your MySQL server root user.
+replacing `your_password` with the password of your MySQL server root user
+(the `authserver.conf` has the `LoginDatabaseInfo` variable only).
+
+In the worldserver.conf file, also set:
+
+`DataDir = "/home/youruser/azeroth-server/data"`
+
+replacing `/home/youruser/azeroth-server` with the path where you installed the binaries.
 
 ## 5) Download the data files
 
