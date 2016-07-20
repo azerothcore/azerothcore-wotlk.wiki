@@ -32,7 +32,9 @@ Inside the folder where you installed the binaries (e.g. `/home/youruser/azeroth
 Open both `authserver.conf` and `worldserver.conf` files and go to the `MYSQL SETTINGS` section, then set the variables:
 
 `LoginDatabaseInfo     = "127.0.0.1;3306;root;your_password;auth"`
+
 `WorldDatabaseInfo     = "127.0.0.1;3306;root;your_password;world"`
+
 `CharacterDatabaseInfo = "127.0.0.1;3306;root;your_password;characters"`
 
 replacing `your_password` with the password of your MySQL server root user.
