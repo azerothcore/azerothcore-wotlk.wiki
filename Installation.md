@@ -8,6 +8,8 @@ Make sure your system fits with the [requirements](https://github.com/AzerothCor
 
 ## 3) Compiling
 
+### Compiling on GNU/Linux or Mac OS X
+
 `cd azerothcore`
 
 `mkdir build; cd build`
@@ -16,11 +18,21 @@ Before running the following command, replace `/home/youruser/azeroth-server/` w
 
 `cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRIPTS=1`
 
-Replace `4` with the number of threads that you want to execute:
+Then:
+
+- On GNU/Linux, replace `4` with the number of threads that you want to execute and type
 
 `make -j 4`
 
 `make install`
+
+- On Mac OS X:
+
+TODO
+
+### Compiling on Windows
+
+TODO
 
 ## 4) Setting the configuration files
 
