@@ -24,7 +24,18 @@ Replace `4` with the number of threads that you want to execute:
 
 ## 4) Setting the configuration files
 
-TODO
+Inside the folder where you installed the binaries (e.g. `/home/youruser/azeroth-server/`), open the `/etc` folder, then:
+
+- copy the file `authserver.conf.dist` and rename it to `authserver.conf`
+- copy the file `worldserver.conf.dist` and rename it to `worldserver.conf`
+
+Open both `authserver.conf` and `worldserver.conf` files and go to the `MYSQL SETTINGS` section, then set the variables:
+
+`LoginDatabaseInfo     = "127.0.0.1;3306;root;your_password;auth"`
+`WorldDatabaseInfo     = "127.0.0.1;3306;root;your_password;world"`
+`CharacterDatabaseInfo = "127.0.0.1;3306;root;your_password;characters"`
+
+replacing `your_password` with the password of your MySQL server root user.
 
 ## 5) Download the data files
 
