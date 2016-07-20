@@ -2,9 +2,11 @@
 
 Make sure your system fits with the [requirements](https://github.com/AzerothCore/azerothcore-wotlk/wiki/Requirements).
 
+
 ## 2) Getting the source files
 
 `git clone git@github.com:AzerothCore/azerothcore-wotlk.git azerothcore`
+
 
 ## 3) Compiling
 
@@ -34,6 +36,7 @@ TODO
 
 TODO
 
+
 ## 4) Setting the configuration files
 
 Inside the directory where you installed the binaries (e.g. `/home/youruser/azeroth-server/`), open the `/etc` directory, then:
@@ -58,11 +61,13 @@ In the worldserver.conf file, also set:
 
 replacing `/home/youruser/azeroth-server` with the path where you installed the binaries.
 
+
 ## 5) Download the data files
 
 Go to the directory of your azeroth server (e.g. `/home/youruser/azeroth-server`) and create a new directory named `data`
 
 Download [this archive](https://mega.nz/#F!FMYzASKA!M-RY7OgXUR0nhWpnPKwusg). It contains several archives, extract all of them placing the extracted `dbc`, `maps`, `mmaps`, `vmaps` directories inside the data directory.
+
 
 ## 6) Setting up the database
 
@@ -81,6 +86,31 @@ Create three empty databases:
 - `auth`
 
 if, for some reasons, you decide to name them differently, remember to edit your `authserver.conf` and `worldserver.conf` accordingly.
+
+### Use the AzerothCore Database Assembler
+
+In your sources directory, move to `azerothcore/bin/db_assembler`
+
+copy the file `config.sh.dist` and rename it to `config.sh`
+
+edit `config.sh` and set `ALL_IN_ONE=1`
+
+run the `db_assembler.sh` script:
+
+`./db_assembler.sh`
+
+it will generate the databases under the `/data/sql/databases/` directory of your azerothcore sources directory.
+
+### Import the SQL dumps
+
+Import the generated databases
+
+- `auth.sql` to your `auth` database
+
+- `characters.sql` to your `characters` database
+
+- `world.sql` to your `world` database
+
 
 ## 7) Starting the servers
 
