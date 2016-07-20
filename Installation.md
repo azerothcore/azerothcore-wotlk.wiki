@@ -16,7 +16,7 @@ Before running the following command, replace `/home/youruser/azeroth-server/` w
 
 `cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRIPTS=1`
 
-Replace 4 with the number of threads that you want to execute:
+Replace `4` with the number of threads that you want to execute:
 
 `make -j 4`
 
