@@ -1,6 +1,8 @@
 How-To
 
-* [[Contribute|Contribute]]
+* [[Installation|Installation]]
+
+* [[Requirements|Requirements]]
 
 * [[Contribute|Contribute]]
 
