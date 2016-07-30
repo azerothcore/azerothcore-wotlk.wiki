@@ -14,3 +14,5 @@ Documentation
 * [[Project Versioning|Project-Versioning]]
 
 * [[Hooks Bash|Hooks-Bash]]
+
+* [[Hooks Cmake|Hooks-Cmake]]
