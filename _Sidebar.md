@@ -8,6 +8,9 @@ How-To
 
 * [[Custom Configuration File|Custom-Configuration-File]]
 
+* [[Create a Module|Create-a-Module]]
+
+* [[Create a Script|Create-a-Script]]
 
 Documentation
 
