@@ -6,6 +6,8 @@ How-To
 
 * [[Contribute|Contribute]]
 
+* [[Custom Configuration File|Custom-Configuration-File]]
+
 
 Documentation
 
