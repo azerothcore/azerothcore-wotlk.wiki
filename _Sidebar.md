@@ -16,6 +16,10 @@ Documentation
 
 * [[The Modular Structure|The-Modular-Structure]]
 
+* [[Directory Structure|Directory-Structure]]
+
+* [[Coding Standards|Coding-Standards]]
+
 * [[Project Versioning|Project-Versioning]]
 
 * [[Hooks Bash|Hooks-Bash]]
