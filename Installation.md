@@ -16,21 +16,21 @@ Make sure your system fits with the [requirements](https://github.com/AzerothCor
 
 `mkdir build; cd build`
 
-Before running the following command, replace `/home/youruser/azeroth-server/` with the path of the server installation (where you want to place the compiled binaries):
+Before running the CMake command, replace `/home/youruser/azeroth-server/` with the path of the server installation (where you want to place the compiled binaries).
+
+**CMake on Linux:**
 
 `cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRIPTS=1`
 
-Then:
+**CMake on Mac OS X:**
 
-- On GNU/Linux, replace `4` with the number of threads that you want to execute and type
+`cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRIPTS=1 -DMYSQL_ADD_INCLUDE_PATH=/usr/local/include -DMYSQL_LIBRARY=/usr/local/mysql/lib/libmysqlclient_r.dylib -DREADLINE_INCLUDE_DIR=/usr/local/opt/readline/include -DREADLINE_LIBRARY=/usr/local/opt/readline/lib/libreadline.dylib -DOPENSSL_INCLUDE_DIR=/usr/local/opt/openssl/include -DOPENSSL_SSL_LIBRARIES=/usr/local/opt/openssl/lib/libssl.dylib -DOPENSSL_CRYPTO_LIBRARIES=/usr/local/opt/openssl/lib/libcrypto.dylib`
+
+Then, replacing `4` with the number of threads that you want to execute, type:
 
 `make -j 4`
 
 `make install`
-
-- On Mac OS X:
-
-TODO
 
 ### Compiling on Windows
 
