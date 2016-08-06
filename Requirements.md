@@ -7,9 +7,21 @@
 
 # Mac OS X
 
-TODO
+Install XCode using the App Store, then open the terminal and type:
 
+`xcodeselect --install`
+
+For those who don't have [Homebrew](http://brew.sh/) installed, you can easily install it typing:
+
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+Then use it to install the required packages:
+
+`brew update`
+
+`brew install openssl readline cmake ace coreutils`
 
 # Windows
 
 TODO
+***
