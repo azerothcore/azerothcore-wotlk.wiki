@@ -18,13 +18,17 @@ One thing you can do is to update your core and check if the issue is still vali
 
 ## How to open an issue
 
-When you find a bug, first try to update your core to the latest AzerothCore revision.
+Important things to do before reporting a bug:
 
-If the bug is still there, you can [open an issue](https://github.com/azerothcore/azerothcore-wotlk/issues/new) and include:
+**1) Update your core to the latest AzerothCore revision and check whether the bug is still there**
 
-- the description of the bug, including any useful links and IDs/GUIDs/names of any related entities (NPCs, spells, gameobjects, etc..)
-- the core revision (commit hash) of the AzerothCore you are running on, do not write just "latest version" even if you have just updated your core
-- if it is about a build problem, it would be useful to know also your operating system and compiler version
+**2) Search among the [issues](https://github.com/azerothcore/azerothcore-wotlk/issues) to check if someone has already reported the bug, in that case you have just to comment the issue to confirm the bug (including your core revision)**
+
+If **(and only if)** the bug hasn't been reported yet, you can [open an issue](https://github.com/azerothcore/azerothcore-wotlk/issues/new) and include:
+
+- the **description of the bug**, including any useful **links** and **IDs/GUIDs/names** of any related entities (NPCs, spells, gameobjects, etc..)
+- the **core revision (commit hash)** of the AzerothCore you are running on, **do not write just "latest version"** even if you have just updated your core
+- if it is about a build problem, it would be useful to know also your **operating system** and **compiler version**
 
 ## How to test a Pull Request
 
