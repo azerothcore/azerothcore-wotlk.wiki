@@ -6,7 +6,7 @@ How-To
 
 * [[Contribute|Contribute]]
 
-* [[Sync your fork|Syncing-your-fork]]
+* [[Syncing your fork|Syncing-your-fork]]
 
 * [[Custom Configuration File|Custom-Configuration-File]]
 
