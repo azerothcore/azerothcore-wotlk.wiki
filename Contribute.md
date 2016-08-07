@@ -1,18 +1,18 @@
 You can contribute in several ways to AzerothCore:
 
-- opening an issue
+- [commenting an open issue](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-comment-an-issue)
 
-- commenting an open issue
+- [opening an issue](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-open-an-issue)
 
-- testing an open Pull Request
+- [testing an open pull request](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-test-a-pull-request)
 
-- opening a Pull Request
+- [creating a pull request](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-create-a-pull-request)
 
-## How to open an issue
+## How to comment an issue
 
 TODO
 
-## How to comment an issue
+## How to open an issue
 
 TODO
 
