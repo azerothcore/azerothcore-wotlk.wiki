@@ -59,7 +59,26 @@ To switch back to the master branch, just type:
 
 ## How to create a Pull Request
 
-TODO
+Important things when dealing with PRs:
+
+- Create one separate PR for each feature/fix (so use a separate branch for each PR)
+- [Squash all commits](https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/) that are about the same thing
+
+In order to create a Pull Request, you have to fork the AzerothCore repository (via web, using the top-right Fork button) and clone your fork locally.
+
+If you already have a local fork, remember to [sync it](https://github.com/azerothcore/azerothcore-wotlk/wiki/Syncing-your-fork) before creating a new PR.
+
+Open a terminal and move to your local clone of the fork, then create a new branch by typing:
+
+`git checkout -b my-branch` (Note: **my-branch** is an arbitrary name, choose whatever you want here)
+
+Now add your changes to the code, then commit and push them:
+
+`git commit -am "Commit message here"`
+
+`git push`
+
+Now via web open your repository, switch to your new branch and click to _New pull request_
 
 
 ## Improve the Wiki
