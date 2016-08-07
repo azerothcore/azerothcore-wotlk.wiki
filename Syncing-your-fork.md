@@ -1,3 +1,5 @@
+Syncing your fork is always a good idea when you create a Pull Request.
+
 # How to sync your AzerothCore fork
 
 Open your terminal and move to the local clone of your AzerothCore fork.
