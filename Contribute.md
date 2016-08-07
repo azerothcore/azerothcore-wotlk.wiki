@@ -8,7 +8,7 @@ You can contribute in several ways to AzerothCore:
 
 - [creating a pull request](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-create-a-pull-request)
 
-- [improving our wiki]
+- [improving our wiki](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#improve-the-wiki)
 
 ## How to comment an issue
 
