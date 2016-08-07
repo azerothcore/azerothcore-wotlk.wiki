@@ -12,11 +12,19 @@ You can contribute in several ways to AzerothCore:
 
 ## How to comment an issue
 
-TODO
+You can help much by checking the [issues](https://github.com/azerothcore/azerothcore-wotlk/issues) and partecipate their discussions.
+
+One thing you can do is to update your core and check if the issue is still valid on your revision, then you can write a comment including the commit hash.
 
 ## How to open an issue
 
-TODO
+When you find a bug, first try to update your core to the latest AzerothCore revision.
+
+If the bug is still there, you can [open an issue](https://github.com/azerothcore/azerothcore-wotlk/issues/new) and include:
+
+- the description of the bug, including any useful links and IDs/GUIDs/names of any related entities (NPCs, spells, gameobjects, etc..)
+- the core revision (commit hash) of the AzerothCore you are running on, do not write just "latest version" even if you have just updated your core
+- if it is about a build problem, it would be useful to know also your operating system and compiler version
 
 ## How to test a Pull Request
 
