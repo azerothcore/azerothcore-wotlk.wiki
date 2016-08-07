@@ -12,7 +12,7 @@ You can contribute in several ways to AzerothCore:
 
 ## How to comment an issue
 
-You can help much by checking the [issues](https://github.com/azerothcore/azerothcore-wotlk/issues) and partecipate their discussions.
+You can help much by checking the [issues](https://github.com/azerothcore/azerothcore-wotlk/issues) and joining their discussions.
 
 One thing you can do is to update your core and check if the issue is still valid on your revision, then you can write a comment including the commit hash.
 
@@ -32,7 +32,27 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 
 ## How to test a Pull Request
 
-TODO
+Open a PR via web, just below the title there is such a label:
+
+> Someuser wants to merge X commits into azerothcore:master from **someuser**:**branch-name**
+
+Now open your terminal and move to the AzerothCore source clone.
+
+Replacing **someuser** and **branch-name** with the ones you've seen via web, type:
+
+`git remote add someuser branch-name`
+
+`git fetch someuser`
+
+`git checkout -b someuser_branch-name someuser/branch-name`
+
+this way you've just created and switched to a new local branch named **_someuser_branch-name_** which contains the PR changes.
+
+You can now recompile your core, test the PR and give your feedback about it.
+
+To switch back to the master branch, just type:
+
+`git checkout master`
 
 ## How to create a Pull Request
 
