@@ -10,6 +10,7 @@ You can contribute in several ways to AzerothCore:
 
 - [improving our wiki](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#improve-the-wiki)
 
+
 ## How to comment an issue
 
 You can help much by checking the [issues](https://github.com/azerothcore/azerothcore-wotlk/issues) and joining their discussions.
@@ -29,6 +30,7 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 - the **description of the bug**, including any useful **links** and **IDs/GUIDs/names** of any related entities (NPCs, spells, gameobjects, etc..)
 - the **core revision (commit hash)** of the AzerothCore you are running on, **do not write just "latest version"** even if you have just updated your core
 - if it is about a build problem, it would be useful to know also your **operating system** and **compiler version**
+
 
 ## How to test a Pull Request
 
@@ -54,9 +56,11 @@ To switch back to the master branch, just type:
 
 `git checkout master`
 
+
 ## How to create a Pull Request
 
 TODO
+
 
 ## Improve the Wiki
 
