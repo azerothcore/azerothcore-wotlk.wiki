@@ -60,4 +60,4 @@ TODO
 
 ## Improve the Wiki
 
-TODO
+Do you want to improve or add a page to our wiki? Good! Let's discuss it using [our chat](https://gitter.im/azerothcore/azerothcore-wotlk).
