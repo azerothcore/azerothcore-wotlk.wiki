@@ -83,4 +83,4 @@ Now via web open your repository, switch to your new branch and click to _New pu
 
 ## Improve the Wiki
 
-Do you want to improve or add a page to our wiki? Good! Let's discuss it using [our chat](https://gitter.im/azerothcore/azerothcore-wotlk).
+Do you want to improve or add a page to our wiki? Good! Let's discuss it using [our chat](https://gitter.im/azerothcore/azerothcore).
