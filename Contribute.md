@@ -76,7 +76,7 @@ Now add your changes to the code, then commit and push them:
 
 `git commit -am "Commit message here"`
 
-`git push`
+`git push my-branch`
 
 Now via web open your repository, switch to your new branch and click to _New pull request_
 
