@@ -72,7 +72,11 @@ Open a terminal and move to your local clone of the fork, then create a new bran
 
 `git checkout -b my-branch` (Note: **my-branch** is an arbitrary name, choose whatever you want here)
 
-Now add your changes to the code, then commit and push them:
+Now add your changes to the code.
+
+If you are going to add some SQL code, read the [README.md about how to proper add SQL update files](https://github.com/azerothcore/azerothcore-wotlk/blob/master/data/sql/updates/README.md).
+
+Then commit and push them:
 
 `git commit -am "Commit message here"`
 
