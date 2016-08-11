@@ -74,9 +74,9 @@ Open a terminal and move to your local clone of the fork, then create a new bran
 
 Now add your changes to the code.
 
-If you are going to add some SQL code, read the [README.md about how to proper add SQL update files](https://github.com/azerothcore/azerothcore-wotlk/blob/master/data/sql/updates/README.md).
+**IMPORTANT:** If you are going to add some database contents or structure changes, read [how to deal with SQL files](https://github.com/azerothcore/azerothcore-wotlk/wiki/Dealing-with-SQL-files) first.
 
-Then commit and push them:
+Then you can commit your changes and push them:
 
 `git commit -am "Commit message here"`
 
