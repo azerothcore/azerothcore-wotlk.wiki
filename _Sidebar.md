@@ -6,6 +6,8 @@ How-To
 
 * [[Contribute|Contribute]]
 
+* [[Dealing with SQL files|Dealing-with-SQL-files]]
+
 * [[Syncing your fork|Syncing-your-fork]]
 
 * [[Custom Configuration File|Custom-Configuration-File]]
