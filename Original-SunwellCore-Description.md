@@ -1,4 +1,6 @@
-_This is the content of original page published by sunwell team on their sunwell.pl site when core has been released to the public. It has been stored here just as an archived resource_
+_This is the content of original page published by sunwell team on their sunwell.pl site when core has been released to the public. It has been stored here just as an archived resource
+You can access to the original html page here: http://www.azerothcore.org/pages/sunwell.pl/
+_
 
 <div id="content"> 
 
