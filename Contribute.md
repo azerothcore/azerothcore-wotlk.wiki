@@ -42,7 +42,7 @@ Now open your terminal and move to the AzerothCore source clone.
 
 Replacing **someuser** and **branch-name** with the ones you've seen via web, type:
 
-git add remote someuser https://github.com/SOMEUSER/azerothcore-wotlk.git
+`git add remote someuser https://github.com/SOMEUSER/azerothcore-wotlk.git`
 
 `git fetch someuser`
 
