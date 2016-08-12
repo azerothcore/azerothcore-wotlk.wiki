@@ -23,10 +23,10 @@ Then use it to install the required packages:
 
 # Windows
 
-Install Visual Studio 2013 or 2015 Community 
-Install CMake version >= 2.8
-Install latest version of Git Extensions
-Install OpenSSL version >= 1.0.0 (Do not install the Light version)
+Install Visual Studio 2013 or 2015 Community  
+Install CMake version >= 2.8  
+Install latest version of Git Extensions  
+Install OpenSSL version >= 1.0.0 (Do not install the Light version)  
 
 
 ***
