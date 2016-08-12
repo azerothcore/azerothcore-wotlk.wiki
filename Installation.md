@@ -34,7 +34,27 @@ Then, replacing `4` with the number of threads that you want to execute, type:
 
 ### Compiling on Windows
 
-TODO
+Open CMake , press `Browse Source...` button and select the folder that you cloned earlier then press `Browse Build...` and select a folder where the CMake will generate the build files. Press the `Configure` button.
+
+CMake will ask you to select what compiler to use. For example you'll want to select `Visual Studio 14 2015 Win64` to compile x64 binaries using Visual Studio 2015. Do not change the `Use default native compilers` option. Press `Finish` and wait until CMake is done checking for requires files.  
+
+Change `CMAKE_INSTALL_PREFIX` to the location where you will run your server from.  
+Press `Configure` once again and then press `Generate`. If no error occurred you can close CMake.  
+Go to the location where the build files have been generated and open AzerothCore.sln  
+
+Press `BUILD` then select `Build solution` or press F6.  
+Wait until the Build has been finished (It should take between 10-40 minutes depending on your hardware).  
+
+Go to the bin/Debug or bin/Release folder inside your build folder and copy the following files into `CMAKE_INSTALL_PREFIX` folder:  
+`authserver.exe`  
+`worldserver.exe`  
+`libmysql.dll`  
+`ace.dll`  
+`authserver.conf.dist` and rename it to `authserver.conf`  
+`worldserver.conf.dist` and rename it to `worldserver.conf`  
+
+Copy `libeay32.dll` and `ssleay32.dll` from OpenSSL install folder into `CMAKE_INSTALL_PREFIX`.  
+**Note:** Do not use ARM architecture as azerothcore requires SSE2 and ARM doesn't support it.  
 
 
 ## 4) Setting the configuration files
@@ -115,4 +135,4 @@ in the other one:
 
 ### Windows
 
-TODO
+Run `worldserver.exe` and `authserver.exe` from `CMAKE_INSTALL_PREFIX`.
