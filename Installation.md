@@ -114,6 +114,10 @@ copy the file `config.sh.dist` and rename it to `config.sh`
 
 edit `config.sh` and set `ALL_IN_ONE=1`
 
+Now move to `azerothcore/bin/db_assembler/`.
+
+- For Mac OS X users **only**: open the `db_assembler.sh` file with a text editor and replace the first line `#!/bin/bash` with **#!/usr/local/bin/bash**
+
 run the `db_assembler.sh` script:
 
 `./db_assembler.sh`
