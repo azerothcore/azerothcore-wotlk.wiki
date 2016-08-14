@@ -19,7 +19,7 @@ Then use it to install the required packages:
 
 `brew update`
 
-`brew install openssl readline cmake ace coreutils`
+`brew install openssl readline cmake ace coreutils bash bash-completion`
 
 # Windows
 
