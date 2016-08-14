@@ -106,10 +106,23 @@ Create three empty databases:
 - `auth`
 
 if, for some reasons, you decide to name them differently, remember to edit your `authserver.conf` and `worldserver.conf` accordingly.
+### Use the AzerothCore Database Assembler
+
+In your sources directory, move to `azerothcore/conf`
+
+copy the file `config.sh.dist` and rename it to `config.sh`
+
+edit `config.sh` and set `ALL_IN_ONE=1`
+
+run the `db_assembler.sh` script:
+
+`./db_assembler.sh`
+
+it will generate the databases under the `/bin/db_assembler/output` directory of your azerothcore sources directory.
 
 ### Import the SQL dumps
-
-Using your MySQL client tool, import the SQL dumps located under **/data/sql/base/**:
+ 
+Using your MySQL client tool, import the generated SQL dumps:
 
 - `auth.sql` to your `auth` database
 
