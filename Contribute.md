@@ -84,6 +84,11 @@ Then you can commit your changes and push them:
 
 Now via web open your repository, switch to your new branch and click to _New pull request_
 
+### Giving credit to the author of code
+
+If you want to submit code written by someone else, you can give credits to the author when you commit:
+
+`git commit --author="AuthorName <authoremail@address.com>" -am "Commit message here"`
 
 ## Improve the Wiki
 
