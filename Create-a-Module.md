@@ -18,7 +18,7 @@ Currently you are able to:
 
 ## **How to create a module**
 
-**Here you are an example of Skeleton module: ****[https://github.com/azerothcore/skeleton-modul**e](https://github.com/azerothcore/skeleton-module)
+**Here you are an example of Skeleton module: [https://github.com/azerothcore/skeleton-module](https://github.com/azerothcore/skeleton-module)**
 
 ### **The Basis**
 
