@@ -216,21 +216,21 @@ Every instance in the game is open and available. Exact list of their current st
 
 *   Sunwell Plateau - <span style="color: green">rewritten and available</span>
 *   Black Temple - <span style="color: green">rewritten and available</span>
-*   The Battle for Mount Hyjal - <span style="color: #BC9000">available, not rewritten yet</span>
+*   The Battle for Mount Hyjal - **<span style="color: #BC9000">available, not rewritten yet</span>**
 *   Tempest Keep: The Eye - <span style="color: green">rewritten and available</span>
 *   Serpentshrine Cavern - <span style="color: green">rewritten and available</span>
 *   Magtheridon's Lair - <span style="color: green">rewritten and available</span>
 *   Gruul's Lair - <span style="color: green">rewritten and available</span>
-*   Zul'Aman - <span style="color: #BC9000">available, not rewritten yet</span>
-*   Karazhan - <span style="color: #BC9000">available, not rewritten yet</span>
+*   Zul'Aman - **<span style="color: #BC9000">available, not rewritten yet</span>**
+*   Karazhan - **<span style="color: #BC9000">available, not rewritten yet</span>**
 
 **Vanilla dungeons:**
 
 *   Scholomance - <span style="color: green">rewritten and available</span>
 *   Stratholme - <span style="color: green">rewritten and available</span>
 *   Dire Maul - <span style="color: green">rewritten and available</span>
-*   Blackrock Spire - <span style="color: #BC9000">available, not rewritten yet</span>
-*   Blackrock Depths - <span style="color: #BC9000">available, not rewritten yet</span>
+*   Blackrock Spire - **<span style="color: #BC9000">available, not rewritten yet</span>**
+*   Blackrock Depths - **<span style="color: #BC9000">available, not rewritten yet</span>**
 *   Temple of Atal'Hakkar - <span style="color: green">rewritten and available</span>
 *   Maraudon - <span style="color: green">rewritten and available</span>
 *   Zul'Farrak - <span style="color: green">rewritten and available</span>
@@ -248,11 +248,11 @@ Every instance in the game is open and available. Exact list of their current st
 
 **Vanilla raids:**
 
-*   Temple of Ahn'Qiraj - <span style="color: #BC9000">available, not rewritten yet</span>
-*   Ruins of Ahn'Qiraj - <span style="color: #BC9000">available, not rewritten yet</span>
-*   Blackwing Lair - <span style="color: #BC9000">available, not rewritten yet</span>
-*   Molten Core - <span style="color: #BC9000">available, not rewritten yet</span>
-*   Zul'Gurub - <span style="color: #BC9000">available, not rewritten yet</span>
+*   Temple of Ahn'Qiraj - **<span style="color: #BC9000">available, not rewritten yet</span>**
+*   Ruins of Ahn'Qiraj - **<span style="color: #BC9000">available, not rewritten yet</span>**
+*   Blackwing Lair - **<span style="color: #BC9000">available, not rewritten yet</span>**
+*   Molten Core - **<span style="color: #BC9000">available, not rewritten yet</span>**
+*   Zul'Gurub - **<span style="color: #BC9000">available, not rewritten yet</span>**
 
 We fixed some reported bugs in the not yet rewritten instances, but we are aware more needs to be done. Further reporting bugs in those instances is pointless, because they will be totally rewritten anyway. This list will then be updated accordingly.
 
