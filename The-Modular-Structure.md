@@ -21,3 +21,7 @@ Create and use include.sh in your root directory to interact with our bash syste
 
 Read guide on [[how to create a module|Create-a-Module]]
 
+Software Layer:
+
+![](https://docs.google.com/drawings/d/1shtfCXLg_IRezf3XeUJ0fF5u6cVkMcmjEyA6wURwvME/pub?w=1440&h=1080)
+
