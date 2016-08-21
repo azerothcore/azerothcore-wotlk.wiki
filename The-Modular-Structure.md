@@ -1,5 +1,12 @@
 # The Modular Structure
 
+The project of AzerothCore is based on a fully modular structure that is composed by:
+
+- Custom Modules
+- Core Modules
+
+**CUSTOM MODULES:**
+
 The main purpose of AzerothCore modules is to add/extend functionalities to your server avoiding as much possible the modification of AzerothCore code ( patching ).
 
 Currently you are able to:
@@ -21,7 +28,16 @@ Create and use include.sh in your root directory to interact with our bash syste
 
 Read guide on [[how to create a module|Create-a-Module]]
 
-Software Layer:
+**CORE MODULES:**
+
+Core modules instead are composed by following projects: 
+
+- AzerothCore: The platform that includes all shared tools and sources to develop a WoW Server
+- World Engine: Our MMO framework on which the AzerothCore is based
+- HW-Core: Generic Libraries for c++
+- UWD: Generic tools used by our project
+
+You can see a model of the Software Layers here:
 
 ![](https://docs.google.com/drawings/d/1shtfCXLg_IRezf3XeUJ0fF5u6cVkMcmjEyA6wURwvME/pub?w=1440&h=1080)
 
