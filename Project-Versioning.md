@@ -10,7 +10,7 @@ More in depth:
 
 **MAJOR** version when you make incompatible API / DB structure changes
 
-**MINOR** version when you add functionality in a backwards-compatible manner, and
+**MINOR** version when you add functionality in a backwards-compatible manner
 
 **PATCH** version when you make backwards-compatible bug fixes.
 
