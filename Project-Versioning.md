@@ -23,18 +23,18 @@ At the beginning of each development phase, we will clean the sql/updates folder
 
 * **PHASE 2: Content fixes**: At start of this phase we will publish first <stable> release ( x.0.0 ) and we will:
 
-1) create a branch for it
+  1) create a branch for it
 
-2) export base db with updates included, but we will keep files in sql/updates to allow you easily upgrading from a previous release 
+  2) export base db with updates included, but we will keep files in sql/updates to allow you easily upgrading from a previous release 
 
-3) create a downloadable github release and a dedicated wiki page for documentation.
+  3) create a downloadable github release and a dedicated wiki page for documentation.
 
   During this phase we will continue to fix mechanics and contents without break compatibility with API, DB etc.
 
 
 * **PHASE 3: Only Stability and security fixes**: In this phase we will stop to import mechanic / content fix and we will offer support to only security and stability issues. For example: if a function generates a crash for a null pointer, we will fix it.
 
-We could eventually extends this phase if requested by many people.
+  We could eventually extends this phase if requested by many people.
 
 * **PHASE 4: End of Life ( EOL )**: We will archive that release keeping documentation and branch ofc. You can continue to use/download it, but we won't offer any official support of any kind
 
