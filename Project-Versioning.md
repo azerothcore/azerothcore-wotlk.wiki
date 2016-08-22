@@ -1,8 +1,8 @@
-To versioning our project we're using the semantic versioning standard:
+We are using the semantic versioning standard:
 
 http://semver.org/spec/v2.0.0.html
 
-So we could have for example: **1.5.1** that corresponds to: **MAJOR.MINOR.PATCH**
+For instance, we can have: **1.5.1** that corresponds to: **MAJOR.MINOR.PATCH**
 
 More in depth:
 
@@ -14,12 +14,12 @@ More in depth:
 
 Additional labels for branches ( such as -rc , -dev etc. ) are available as extensions to the MAJOR.MINOR.PATCH format.
 
-* **PHASE 1: Developing Phase**: During the developing phase, we will use the master branch and we can freely make changes to API, DB and all things that could break compatibility with old revisions. 
-At each start of developing phase for a revision we will clean the sql/updates folders archiving old sqls.
+* **PHASE 1: Developing Phase**: During the developing phase, we will use the master branch where we can freely make changes to API, DB and all things that could break compatibility with old revisions. 
+At the beginning of each development phase, we will clean the sql/updates folders archiving old SQLs.
 
   N.B. 
-  * Some big jobs , such as rewriting/implementing features, could be not ready for next revision and be planned for a future one, so they will be kept in dedicated branches instead of master. 
-  * Using master branch you will have immediate access to new awesome features, but you must take care since some commits can break stability in some cases.  
+  * Some big jobs, such as rewriting/implementing features, could be not ready for next revision and eventually they will be planned for a future one, so they will be kept in dedicated branches instead of master. 
+  * Using master branch you will have immediate access to new awesome features, but you must take care since some commits can break stability in some rare cases.
 
 * **PHASE 2: Content fixes**: At start of this phase we will publish first <stable> release ( x.0.0 ) and we will:
 
