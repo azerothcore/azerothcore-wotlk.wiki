@@ -1,6 +1,6 @@
 # Project Versioning
 
-To versioning our project we're using the semantinc versioning standard:
+To versioning our project we're using the semantic versioning standard:
 
 http://semver.org/spec/v2.0.0.html
 
