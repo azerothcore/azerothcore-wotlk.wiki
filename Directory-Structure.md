@@ -26,11 +26,6 @@ contains
     - **acore** 
         - **game-framework**  
           Package that contains the framework to implement a wow server  
-  
- 
-        - **game-scripts**  
-          Generic scripts for wow server  
-  
  
         - **extractors**  
           Collection of ClientData extractors tools  
