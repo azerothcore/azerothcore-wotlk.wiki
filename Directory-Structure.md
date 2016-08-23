@@ -7,20 +7,14 @@ This structure is conformed to our [[modular architecture|The-Modular-Structure]
 ##  AzerothCore Wotlk directory structure:
 
 - **bin**  
-contains
-	binaries/scripts for this project 
-    - **db_assembler** 
-    - **compiler** 
-    - **bash_shared**  
+  contains binaries/scripts for this project   
 
 - **conf**  
-
   Project configuration files  
   
  
 - **data** 
-    - **sql** 
-    - **docs**  
+    All data such as sql, documents etc.
 
 - **modules** 
     - **acore** 
@@ -53,9 +47,3 @@ contains
 
 - **src**  
   All sources strictly related to this application/project and wotlk server version 
-    - **authserver** 
-    - **worldserver** 
-    - **game** 
-    - **scripts** 
-    - **cmake** 
-    - **genrev**
