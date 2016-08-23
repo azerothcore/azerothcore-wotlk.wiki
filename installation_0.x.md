@@ -5,8 +5,7 @@ Make sure your system fits with the [requirements](https://github.com/AzerothCor
 
 ## 2) Getting the source files
 
-`git clone git@github.com:AzerothCore/azerothcore-wotlk.git azerothcore`
-
+`git clone -b 0.x git@github.com:AzerothCore/azerothcore-wotlk.git azerothcore`
 
 ## 3) Compiling
 
