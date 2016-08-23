@@ -1,4 +1,4 @@
-How-To
+How-To ( master 1.x-dev ) 
 
 * [[Installation|Installation]]
 
@@ -15,6 +15,10 @@ How-To
 * [[Create a Module|Create-a-Module]]
 
 * [[Create a Script|Create-a-Script]]
+
+Other supported Versions:
+
+* [[Release 0.x|release_0.x]]
 
 Documentation
 
@@ -34,4 +38,4 @@ Archive
 
 * [[Original SC Description|Original-SunwellCore-Description]]
 
-* [[Previous Versions Documentation|Previous-Version-Documentation]]
+* [[Archived Versions Documentation|Previous-Version-Documentation]]
