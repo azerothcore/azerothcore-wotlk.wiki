@@ -1,8 +1,8 @@
 How-To ( master 1.x-dev ) 
 
-* [[Installation|Installation]]
-
 * [[Requirements|Requirements]]
+
+* [[Installation|Installation]]
 
 * [[Contribute|Contribute]]
 
