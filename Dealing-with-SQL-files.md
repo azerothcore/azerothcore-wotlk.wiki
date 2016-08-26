@@ -35,7 +35,7 @@ The SQL Header is a special query that **must** be added at the top of the conte
 
 The format is the following:
 
-ALTER TABLE version_db_**database** CHANGE COLUMN  **previous-file-name**  **this-file-name**  bit;
+ALTER TABLE version_db_**database** CHANGE COLUMN  **previous_file_name**  **this_file_name**  bit;
 
 Replacing:
 - *database* with **world**, **character** or **auth**
