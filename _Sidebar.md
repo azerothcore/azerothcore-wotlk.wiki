@@ -10,8 +10,6 @@ How-To ( master 1.x-dev )
 
 * [[Syncing your fork|Syncing-your-fork]]
 
-* [[Custom Configuration File|Custom-Configuration-File]]
-
 * [[Create a Module|Create-a-Module]]
 
 * [[Create a Script|Create-a-Script]]
