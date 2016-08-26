@@ -25,8 +25,9 @@ Then use it to install the required packages:
 Install Visual Studio 2013 or 2015 Community  
 Install CMake version >= 2.8  
 Install latest version of [Git Extensions](https://git-scm.com/download/win)  
-Install OpenSSL version >= 1.0.0 (Do not install the Light version) 
-[OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html)- Download the 64bit version. Or you can get both if you plan to compile both 32 and 64bit, they can coexist side by side.
+Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version >= 1.0.0 (Do not install the Light version) 
+
+- Download the 64bit version. Or you can get both if you plan to compile both 32 and 64bit, they can coexist side by side.
 
 1. Find the 64bit version by finding the _latest _ **Win64 OpenSSL** that is **NOT** the "light" version.
     1. Example: **Win64 OpenSSL v1.0.1p**
