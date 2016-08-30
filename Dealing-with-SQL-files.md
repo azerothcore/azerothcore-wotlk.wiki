@@ -28,7 +28,7 @@ _If you want to understand sql versioning more in depth, you've to read this art
 
 This kind of procedure is pretty simple and allow any kind of dev, but also testers, to avoid multiple import of the same queries.
 
-We can proceede by steps:
+We can proceed by steps:
 
 1. go into **data/sql/updates** and choose the pending folder of the database that you have to create the sql file.
 
