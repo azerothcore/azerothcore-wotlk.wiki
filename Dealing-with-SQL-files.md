@@ -10,7 +10,7 @@ Also remember to:
 
 - surround any table or field name with `quotes`, example:
 
-`UPDATE `table_name` SET `field_I_want_to_change` = 'new value' WHERE `entry` = 10`
+`UPDATE table_name SET field_I_want_to_change = 'new value' WHERE entry = 10`
 
 ## How to create an sql update file
 
