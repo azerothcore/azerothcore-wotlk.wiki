@@ -35,7 +35,7 @@ Replacing:
 
 The following is an example of the SQL Header query ( for auth database ):
 
-`ALTER TABLE auth_db_version CHANGE COLUMN 2016_07_09_01 2016_07_10_00 bit;`
+`ALTER TABLE version_db_auth CHANGE COLUMN 2016_07_09_01 2016_07_10_00 bit;`
 
 ## Versioning by id
 
