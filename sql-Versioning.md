@@ -37,7 +37,7 @@ The following is an example of the SQL Header query ( for auth database ):
 
 `ALTER TABLE auth_db_version CHANGE COLUMN 2016_07_09_01 2016_07_10_00 bit;`
 
-## Versioning by id sql
+## Versioning by id
 
 Pending sql files cannot use the protection system described above because we are not able to know previously the date when they will be accepted. 
 
@@ -53,11 +53,11 @@ if a collision happens ( extremely hard ), it can be easily solved manually howe
 
 the final query will be:
 
-INSERT INTO version_db_auth(`sql_rev`,`required_rev`) VALUES ('1472557015805232200','1472557004102672900');
+`INSERT INTO version_db_auth(sql_rev,required_rev) VALUES ('1472557015805232200','1472557004102672900');`
 
 or in case of not required_rev:
 
-INSERT INTO version_db_auth(`sql_rev`) VALUES ('1472557015805232200');
+`INSERT INTO version_db_auth(sql_rev) VALUES ('1472557015805232200');`
 
 Adding it in first line of your sql, it generates an error in case of double import; Such as for chronological versioning.
 
