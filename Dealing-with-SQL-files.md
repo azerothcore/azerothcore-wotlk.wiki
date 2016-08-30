@@ -95,7 +95,7 @@ COMMIT;
 
 Features described above grant you ( dev / tester / user ) to:
 
-- create PR without go crazy with the alter table header, but avoiding multiple imports
+- create PR without going crazy with the alter table header, but avoiding multiple imports
 - avoid wrong order of updates
 - avoid data inconsistency if an sql generates an error
 
