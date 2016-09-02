@@ -22,10 +22,17 @@ Then use it to install the required packages:
 
 # Windows
 
-Install Visual Studio 2013 or 2015 Community  
-Install CMake version >= 2.8  
-Install latest version of [Git Extensions](https://git-scm.com/download/win)  
-Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version >= 1.0.0 (Do not install the Light version) 
+* Install Visual Studio 2013 or 2015 Community  
+
+* Install [CMake](https://cmake.org/) version >= 2.8  
+
+* Install latest version of [Git Extensions](https://git-scm.com/download/win)
+
+* [Mysql Development File](https://docs.google.com/uc?id=0B1fF5EIDoF1fWjYwQ1FCNUJmMWc&export=download)
+These files are shipped with MySQL Server but to make it easier we packed the libs and include files for both 32 bits and 64 bits.
+Extract the files to a known location, e.g, C:\MySQL, directory structure must be following: C:\MySQL\include and C:\MySQL\lib\debug (Move libmysql.dll and libmysql.lib there) 
+
+* Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version >= 1.0.0 (Do not install the Light version) 
 
 - Download the 64bit version. Or you can get both if you plan to compile both 32 and 64bit, they can coexist side by side.
 
@@ -37,6 +44,5 @@ Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version >=
 
 3. _Note #1: If you get a "Missing Microsoft Visual C++ 2008 Redistributables" error message while installing OpenSSL, download the ** [Microsoft Visual C++ 2008 Redistributable Package (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=29) ** (1.7MB Installer) and install it. If you need 32bit support, download and install the [ **Microsoft Visual C++ 2008 Redistributable Package (x86)** ](http://www.microsoft.com/en-us/download/details.aspx?id=15336)._
 4. _Note #2: While installing OpenSSL, choose **The OpenSSL binaries (/bin) directory** (NOT "The Windows system directory") when given the choice on where to copy the OpenSSL DLLs. These DLLs will need to be located easily for [Core Installation](https://trinitycore.atlassian.net/wiki/display/tc/Windows+Requirements#WindowsRequirements-windows)._  
-
 
 ***
