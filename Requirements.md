@@ -29,10 +29,10 @@ Then use it to install the required packages:
 * Install latest version of [Git Extensions](https://git-scm.com/download/win)
 
 * [Mysql Development File](https://docs.google.com/uc?id=0B1fF5EIDoF1fWjYwQ1FCNUJmMWc&export=download)
+  
+  These files are shipped with MySQL Server but to make it easier we packed the libs and include files for both 32 bits and 64 bits.
 
-These files are shipped with MySQL Server but to make it easier we packed the libs and include files for both 32 bits and 64 bits.
-
-Extract the files to a known location, e.g, C:\MySQL, directory structure must be following: C:\MySQL\include and C:\MySQL\lib\debug (Move libmysql.dll and libmysql.lib there) 
+  Extract the files to a known location, e.g, C:\MySQL, directory structure must be following: C:\MySQL\include and C:\MySQL\lib\debug (Move libmysql.dll and libmysql.lib there) 
 
 * Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version >= 1.0.0 (Do not install the Light version) 
 
