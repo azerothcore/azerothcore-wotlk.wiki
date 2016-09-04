@@ -14,6 +14,8 @@ How-To ( master 1.x-dev )
 
 * [[Create a Script|Create-a-Script]]
 
+* [[Work with .conf files|how-to-work-with-conf-files]]
+
 Other supported Versions:
 
 * [[Release 0.x|release_0.x]]
