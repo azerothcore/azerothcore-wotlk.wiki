@@ -78,7 +78,7 @@ Inside the directory where you installed the binaries (e.g. `/home/youruser/azer
 - copy the file `authserver.conf.dist` and rename it to `authserver.conf` ( DO NOT REMOVE THE .dist FILE )
 - copy the file `worldserver.conf.dist` and rename it to `worldserver.conf` ( DO NOT REMOVE THE .dist FILE )
 
-Please Read [[How to edit .conf files|how-to-edit-conf-files]] article to understand how configuration files work, and why you need the .dist file too
+_Please Read [[How to edit .conf files|how-to-edit-conf-files]] article to understand how configuration files work, and why you need the .dist file too_
 
 Open both `authserver.conf` and `worldserver.conf` files and go to the `MYSQL SETTINGS` section, then set the variables:
 
