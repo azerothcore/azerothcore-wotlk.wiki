@@ -20,7 +20,7 @@ A property is composed by a name and a value that will be loaded inside an objec
 
 At server startup we read first the .dist files and load all propoerties under sConfig object. The .conf file will be loaded Right after: all new properties will be added to the sConfig object , instead properties with the same name overwrite old one from .dist 
 
-This allow you to create tiny .conf file that DOES NOT REQUIRE to have all .conf.dist properties inside since they has been already loaded before.
+This allow you to create tiny .conf file that DOES NOT REQUIRE to have all .conf.dist properties inside since they have been already loaded before.
 
 For example, if you want to keep all default conf but you've to change just the database properties, you can create a worldserver.conf file with just:
 
