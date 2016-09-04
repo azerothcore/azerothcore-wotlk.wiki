@@ -48,15 +48,28 @@ _XX depends if you are compiling in 32 or 64 bits mode. ( See [[Windows Requirem
 Press `BUILD` then select `Build solution` or press F6.  
 Wait until the Build has been finished (It should take between 10-40 minutes depending on your hardware).  
 
-Go to the bin/Debug or bin/Release folder inside your build folder and copy the following files into `CMAKE_INSTALL_PREFIX` folder:  
-`authserver.exe`  
-`worldserver.exe`  
-`libmysql.dll`  
-`ace.dll`  
-`authserver.conf.dist` and rename it to `authserver.conf`  
-`worldserver.conf.dist` and rename it to `worldserver.conf`  
+You will find your freshly compiled binaries in the Build\bin\Release or Build\bin\Debug folder. These are all used to run your server at the end of this instruction.
+ 
+You will need the following files in order for the core to function properly:
+ 
+libeay32.dll
+libmySQL.dll 
+ssleay32.dll 
+ace.dll
+worldserver.conf.dist 
+worldserver.exe 
+authserver.conf.dist 
+authserver.exe
 
-Copy `libeay32.dll` and `ssleay32.dll` from OpenSSL install folder into `CMAKE_INSTALL_PREFIX`.  
+Please read [[How to edit .conf files|how-to-edit-conf-files]] article
+or just:
+
+copy and rename `authserver.conf.dist` to `authserver.conf` ( do not delete the .dist file) 
+copy and rename `worldserver.conf.dist` to `worldserver.conf` ( do not delete the .dist file)
+
+Copy `libeay32.dll` and `ssleay32.dll` from OpenSSL install folder into `CMAKE_INSTALL_PREFIX`.
+Copy `libmysql.dll` from your MYSQL_LIBRARY path into `CMAKE_INSTALL_PREFIX`
+
 **Note:** Do not use ARM architecture as azerothcore requires SSE2 and ARM doesn't support it.  
 
 
