@@ -31,22 +31,22 @@ WorldDatabaseInfo     = "127.0.0.1;3306;root;root;azerothcore_test_world"
 CharacterDatabaseInfo = "127.0.0.1;3306;root;root;azerothcore_test_chars"
 ```
 
-### Modules cases
+### Modules case
 
-After normal .conf and .conf.dist files has been loaded, you're able to load infinite other configuration files using scripts/modules API. They will have the same behaviour of .conf described above. However, we do not recommend you to overwrite server configuration files since you can have concurrency issues with other modules that use them too.
+After normal .conf and .conf.dist files has been loaded, you're able to load infinite other configuration files using scripts/modules API. They will have the same behaviour of .conf described above. However, we do not recommend you to overwrite server configuration properties since you can have concurrency issues with other modules that use them too, **create new namespaced properties instead**.
 
-Create instead properties with a namespace and use them. For example, if you want to improve in your module the "disable water breath" functionality of the core. Instead of add this property in your conf file:
+For example, if you want to improve in your module the "disable water breath" functionality of the core. Instead of add this property in your conf file:
 
-DisableWaterBreath = x
+`DisableWaterBreath = x`
 
 You can use something like:
 
-MyModuleName.DisableWaterBreath = x
+`MyModuleName.DisableWaterBreath = x`
 
 and work with it
 
 
-## Summary
+## Conclusion
 
 To summarize this article, we can say that the configuration files will be loaded following this flow:
 
