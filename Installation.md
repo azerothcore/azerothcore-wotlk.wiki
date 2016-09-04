@@ -57,18 +57,11 @@ libeay32.dll
 libmySQL.dll 
 ssleay32.dll 
 ace.dll
-worldserver.conf.dist 
+worldserver.conf.dist
 worldserver.exe 
 authserver.conf.dist 
 authserver.exe
 ```
-
-Please read [[How to edit .conf files|how-to-edit-conf-files]] article , or simply:
-
-copy and rename `authserver.conf.dist` to `authserver.conf` ( do not delete the .dist file)
-
-copy and rename `worldserver.conf.dist` to `worldserver.conf` ( do not delete the .dist file)
-
 
 Copy `libeay32.dll` and `ssleay32.dll` from OpenSSL install folder into `CMAKE_INSTALL_PREFIX`.
 
@@ -80,10 +73,12 @@ Copy `libmysql.dll` from your MYSQL_LIBRARY path into `CMAKE_INSTALL_PREFIX`
 
 ## 4) Setting the configuration files
 
-Inside the directory where you installed the binaries (e.g. `/home/youruser/azeroth-server/`), open the `/etc` directory, then:
+Inside the directory where you installed the binaries (e.g. `/home/youruser/azeroth-server/`), open the directory where configuration files has been installed  ( `etc/` on linux ) , then:
 
-- copy the file `authserver.conf.dist` and rename it to `authserver.conf`
-- copy the file `worldserver.conf.dist` and rename it to `worldserver.conf`
+- copy the file `authserver.conf.dist` and rename it to `authserver.conf` ( DO NOT REMOVE THE .dist FILE )
+- copy the file `worldserver.conf.dist` and rename it to `worldserver.conf` ( DO NOT REMOVE THE .dist FILE )
+
+Please Read [[How to edit .conf files|how-to-edit-conf-files]] article to understand how configuration files work, and why you need the .dist file too
 
 Open both `authserver.conf` and `worldserver.conf` files and go to the `MYSQL SETTINGS` section, then set the variables:
 
