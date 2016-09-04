@@ -4,7 +4,7 @@ In fact our modules are capable of create their own [[configuration files|Create
 
 ## Why worldserver and authserver needs .conf.dist files to be present in installation path?
 
-It's because AzerothCore use them as a "fallback" for configurations that you don't have on copied .conf file ( for example if we updated the dist or you removed a conf )
+It's because AzerothCore use them as a "fallback" for configurations that you don't have on copied .conf file ( for example if we updated the dist or you've removed a conf )
 
 ## How configuration files are composed
 
@@ -14,7 +14,7 @@ All configuration files load their properties under 2 macro groups ( you must ha
 
 [worldserver] -> for worldserver configurations
 
-A configuration property is composed by a name and a value that will be loaded inside an array at server startup / config reloading.
+A property is composed by a name and a value that will be loaded inside an array at server startup / config reloading.
 
 ## How does the multiple .conf file loading works?
 
