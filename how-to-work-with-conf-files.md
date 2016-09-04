@@ -14,7 +14,7 @@ All configuration files load their properties under 2 macro groups ( you must ha
 
 [worldserver] -> for worldserver configurations
 
-A property is composed by a name and a value that will be loaded inside an array at server startup / config reloading.
+A property is composed by a name and a value that will be loaded inside an object at server startup / config reloading.
 
 ## How does the multiple .conf file loading works?
 
