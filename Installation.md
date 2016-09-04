@@ -52,6 +52,7 @@ You will find your freshly compiled binaries in the Build\bin\Release or Build\b
  
 You will need the following files in order for the core to function properly:
  
+```
 libeay32.dll
 libmySQL.dll 
 ssleay32.dll 
@@ -60,15 +61,19 @@ worldserver.conf.dist
 worldserver.exe 
 authserver.conf.dist 
 authserver.exe
+```
 
-Please read [[How to edit .conf files|how-to-edit-conf-files]] article
-or just:
+Please read [[How to edit .conf files|how-to-edit-conf-files]] article , or simply:
 
-copy and rename `authserver.conf.dist` to `authserver.conf` ( do not delete the .dist file) 
+copy and rename `authserver.conf.dist` to `authserver.conf` ( do not delete the .dist file)
+
 copy and rename `worldserver.conf.dist` to `worldserver.conf` ( do not delete the .dist file)
 
+
 Copy `libeay32.dll` and `ssleay32.dll` from OpenSSL install folder into `CMAKE_INSTALL_PREFIX`.
+
 Copy `libmysql.dll` from your MYSQL_LIBRARY path into `CMAKE_INSTALL_PREFIX`
+
 
 **Note:** Do not use ARM architecture as azerothcore requires SSE2 and ARM doesn't support it.  
 
