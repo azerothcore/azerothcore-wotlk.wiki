@@ -18,7 +18,7 @@ A property is composed by a name and a value that will be loaded inside an objec
 
 ## How does the multiple .conf file loading works?
 
-At server startup we read first the .dist files and load all propoerties under sConfig object. The .conf file will be loaded Right after: all new propoerties will be added to the sConfig object , instead properties with the same name overwrite old one from .dist 
+At server startup we read first the .dist files and load all propoerties under sConfig object. The .conf file will be loaded Right after: all new properties will be added to the sConfig object , instead properties with the same name overwrite old one from .dist 
 
 This allow you to create a thin .conf file that DO NOT REQUIRE to have all .conf.dist properties inside since they are already loaded before.
 
