@@ -46,3 +46,13 @@ MyModuleName.DisableWaterBreath = x
 and work with it
 
 
+## Summary
+
+To summarize this article, we can say that the configuration files will be loaded following this flow:
+
+
+```
+loading all new properties from worldserver.dist.conf
+loading all new properties from worldserver.conf ( and overwrite properties with same name loaded before )
+loading all new properties from modules .conf files ( and overwrite properties with same name loaded before )
+```
