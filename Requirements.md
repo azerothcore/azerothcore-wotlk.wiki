@@ -22,7 +22,7 @@ Then use it to install the required packages:
 
 # Windows
 
-* Install Visual Studio 2013 or 2015 Community  
+* Install Visual Studio >= 14 ( 2015 update 3 Desktop Community )  
 
 * Install [CMake](https://cmake.org/) version >= 2.8  
 
