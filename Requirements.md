@@ -28,6 +28,8 @@ Then use it to install the required packages:
 
 * Install latest version of [Git Extensions](https://git-scm.com/download/win)
 
+* [MySQL Server Community Edition](http://dev.mysql.com/downloads/mysql/5.6.html) ( 5.6 or 5.5 )
+
 * [Mysql Development File](https://docs.google.com/uc?id=0B1fF5EIDoF1fWjYwQ1FCNUJmMWc&export=download)
   
   These files are shipped with MySQL Server but to make it easier we packed the libs and include files for both 32 bits and 64 bits.
