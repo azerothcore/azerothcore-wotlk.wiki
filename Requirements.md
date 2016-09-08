@@ -36,7 +36,7 @@ Then use it to install the required packages:
 
   Extract the files to a known location, e.g, C:\MySQL, directory structure must be following: C:\MySQL\include and C:\MySQL\lib\debug (Move libmysql.dll and libmysql.lib there) 
 
-* Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version >= 1.0.0 (Do not install the Light version) 
+* Install [OpenSSL](http://www.slproweb.com/products/Win32OpenSSL.html) version 1.0.x (Do not install the Light version) 
   
   Download the 64bit version. Or you can get both if you plan to compile both 32 and 64bit, they can coexist side by side.
 
