@@ -15,7 +15,7 @@ You can contribute in several ways to AzerothCore:
 
 You can help much by checking the [issues](https://github.com/azerothcore/azerothcore-wotlk/issues) and joining their discussions.
 
-One thing you can do is to update your core and check if the issue is still valid on your revision, then you can write a comment including the commit hash.
+One thing you can do is to update your core and check if the issue is still valid on your revision, then you can write a comment **including the commit hash**.
 
 ## How to open an issue
 
