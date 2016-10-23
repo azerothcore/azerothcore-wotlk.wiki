@@ -4,13 +4,13 @@ If you are not confident with the SQL language, we suggest to read [this tutoria
 
 Also remember to:
 
-- use [UPDATE](http://www.w3schools.com/sql/sql_update.asp) in order to change the value of fields of existing rows
+- always use [UPDATE](http://www.w3schools.com/sql/sql_update.asp) in order to change the value of fields of **existing rows**
 
-- use [INSERT](http://www.w3schools.com/sql/sql_insert.asp) in order to insert new rows, but be sure to avoid import errors using [DELETE](http://www.w3schools.com/sql/sql_delete.asp) before INSERT
+- use [INSERT](http://www.w3schools.com/sql/sql_insert.asp) in order to insert **new rows only**, but be sure to avoid import errors using [DELETE](http://www.w3schools.com/sql/sql_delete.asp) before INSERT
 
-- surround any table or field name with `quotes`, example:
+- surround any table or field name with `backticks`, and string values with `single quotes`, example:
 
-`UPDATE table_name SET field_I_want_to_change = 'new value' WHERE entry = 10`
+``UPDATE `table_name` SET `field_I_want_to_change` = 'new string value' WHERE `entry` = 10``
 
 ## How to create an sql update file
 
