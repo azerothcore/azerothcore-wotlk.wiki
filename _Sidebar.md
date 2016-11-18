@@ -20,10 +20,6 @@ Current supported Versions:
 
 * [[Release 1.x - First Composition|release_1.x]]
 
-Old unsupported Versions:
-
-* [[Release 0.x - SunWell|release_0.x]]
-
 Documentation
 
 * [[The Modular Structure|The-Modular-Structure]]
@@ -45,3 +41,7 @@ Archive
 * [[Original SC Description|Original-SunwellCore-Description]]
 
 * [[Archived Versions Documentation|Previous-Version-Documentation]]
+
+Old unsupported Versions:
+
+* [[Release 0.x - SunWell|release_0.x]]
