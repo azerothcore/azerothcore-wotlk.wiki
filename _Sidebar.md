@@ -1,4 +1,4 @@
-How-To ( master 1.x-dev ) 
+How-To ( master 2.x-dev ) 
 
 * [[Requirements|Requirements]]
 
@@ -16,9 +16,13 @@ How-To ( master 1.x-dev )
 
 * [[Work with .conf files|how-to-work-with-conf-files]]
 
-Other supported Versions:
+Current supported Versions:
 
-* [[Release 0.x|release_0.x]]
+* [[Release 1.x - First Composition|release_1.x]]
+
+Old unsupported Versions:
+
+* [[Release 0.x - SunWell|release_0.x]]
 
 Documentation
 
