@@ -59,8 +59,6 @@ To switch back to the master branch, just type:
 
 ## How to create a Pull Request
 
-Remember to create **one separate PR for each feature/fix (so use a separate branch for each PR)**
-
 In order to create a Pull Request, you have to fork the AzerothCore repository (via web, using the top-right Fork button) and clone your fork locally.
 
 If you already have a local fork, remember to [sync it](https://github.com/azerothcore/azerothcore-wotlk/wiki/Syncing-your-fork) before creating a new PR.
@@ -80,6 +78,8 @@ Then you can commit your changes and push them:
 `git push my-branch`
 
 Now via web open your repository, switch to your new branch and click to _New pull request_
+
+IMPORTANT: remember to create **one separate PR for each feature/fix (so use a separate branch for each PR)**
 
 ### Giving credit to the author of code
 
