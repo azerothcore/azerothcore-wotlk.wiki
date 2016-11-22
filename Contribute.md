@@ -59,10 +59,7 @@ To switch back to the master branch, just type:
 
 ## How to create a Pull Request
 
-Important things when dealing with PRs:
-
-- Create one separate PR for each feature/fix (so use a separate branch for each PR)
-- [Squash all commits](https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/) that are about the same thing
+Remember to create **one separate PR for each feature/fix (so use a separate branch for each PR)**
 
 In order to create a Pull Request, you have to fork the AzerothCore repository (via web, using the top-right Fork button) and clone your fork locally.
 
