@@ -36,6 +36,8 @@ Documentation
 
 * [[Hooks Cmake|Hooks-Cmake]]
 
+* [[Database Structure|database-structure]]
+
 Archive
 
 * [[Original SC Description|Original-SunwellCore-Description]]
