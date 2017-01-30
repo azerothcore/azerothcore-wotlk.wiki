@@ -16,6 +16,8 @@ How-To ( master 2.x-dev )
 
 * [[Work with .conf files|how-to-work-with-conf-files]]
 
+* [[Extract Client Data|extract-client-data]]
+
 Current supported Versions:
 
 * [[Release 1.x - First Composition|release_1.x]]
