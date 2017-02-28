@@ -108,7 +108,12 @@ replacing `/home/youruser/azeroth-server` with the path where you installed the 
 
 Go to the directory of your azeroth server (e.g. `/home/youruser/azeroth-server`) and create a new directory named `data`
 
-Download [this archive](https://mega.nz/#F!FMYzASKA!M-RY7OgXUR0nhWpnPKwusg) (maps in this archive are normally outdated and must be re-extracted). It contains several archives, extract all of them placing the extracted `dbc`, `maps`, `mmaps`, `vmaps` directories inside the data directory.
+Two options:
+
+* Extract the data from your own WOW client with AzerothCore extractors
+* Download [maps](http://www.azerothcore.co.uk/downloads/maps.zip) [dbc](http://www.azerothcore.co.uk/downloads/dbc.zip) [vmaps](http://www.azerothcore.co.uk/downloads/vmaps.zip) [mmaps](http://www.azerothcore.co.uk/downloads/mmaps.zip) (([this archive](https://mega.nz/#F!FMYzASKA!M-RY7OgXUR0nhWpnPKwusg) (**maps** in this archive are not up-to-date but other files are)
+
+Extract all the archives and place the extracted `dbc`, `maps`, `mmaps`, `vmaps` directories inside the data directory.
 
 
 ## 6) Setting up the database
