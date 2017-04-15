@@ -110,7 +110,7 @@ Go to the directory of your azeroth server (e.g. `/home/youruser/azeroth-server`
 
 Two options to choose from:
 
-* [Extract the data](/Extract-Client-Data) from your own WOW client with AzerothCore extractors
+* [[Extract Client Data]] from your own WOW client with AzerothCore extractors
 * OR download [maps](http://www.azerothcore.co.uk/downloads/maps.zip), [dbc](http://www.azerothcore.co.uk/downloads/dbc.zip), [vmaps](http://www.azerothcore.co.uk/downloads/vmaps.zip), and [mmaps](http://www.azerothcore.co.uk/downloads/mmaps.zip). ([OLD mega link](https://mega.nz/#F!FMYzASKA!M-RY7OgXUR0nhWpnPKwusg) but **maps** in this archive are not up-to-date while other files are)
 
 Extract all the archives and place the extracted `dbc`, `maps`, `mmaps`, `vmaps` directories inside the data directory.
