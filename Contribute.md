@@ -34,7 +34,9 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 
 ## How to test a Pull Request
 
-Open a PR via web, just below the title there is such a label:
+Open the PR web page picking it from the [list](https://github.com/azerothcore/azerothcore-wotlk/pulls).
+
+Just below the title there is such a label:
 
 > Someuser wants to merge X commits into azerothcore:master from **someuser**:**branch-name**
 
