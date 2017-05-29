@@ -38,6 +38,8 @@ Documentation
 
 * [[Hooks Cmake|Hooks-Cmake]]
 
+* [[Hooks C++|Create-a-new-Hook]]
+
 * [[Database Structure|database-structure]]
 
 Archive
