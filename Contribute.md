@@ -61,11 +61,11 @@ To switch back to the master branch, just type:
 `git checkout master`
 
 
-## How to create a Pull Request (PR)
+## How to create a Pull Request
 
 Official GitHub tutorial [here](https://help.github.com/articles/creating-a-pull-request/).
 
-In order to create a Pull Request, you have to fork the AzerothCore repository (via your web browser, using the top-right Fork button) and clone your fork locally.
+In order to create a Pull Request (PR), you have to fork the AzerothCore repository (via your web browser, using the top-right Fork button) and clone your fork locally.
 
 If you already have a local fork, remember to [sync it](https://github.com/azerothcore/azerothcore-wotlk/wiki/Syncing-your-fork) before creating a new Pull Request.
 
@@ -95,4 +95,4 @@ If you want to submit code written by someone else, you can give credits to the 
 
 ## Improve the Wiki
 
-Do you want to improve or add a page to our wiki? Good! Let's discuss it using [our chat](https://gitter.im/azerothcore/azerothcore).
+Do you want to improve or add a page to our wiki? Good! Let's discuss it using [our chat](https://discord.gg/PaqQRkd).
