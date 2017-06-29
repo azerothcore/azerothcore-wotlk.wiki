@@ -9,7 +9,9 @@ You can contribute in several ways to AzerothCore:
 - [creating a pull request](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-create-a-pull-request)
 
 - [improving our wiki](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#improve-the-wiki)
+## General information
 
+To contribute, you obviously need a github account.
 
 ## How to comment an issue
 
@@ -59,11 +61,13 @@ To switch back to the master branch, just type:
 `git checkout master`
 
 
-## How to create a Pull Request
+## How to create a Pull Request (PR)
 
-In order to create a Pull Request, you have to fork the AzerothCore repository (via web, using the top-right Fork button) and clone your fork locally.
+Official GitHub tutorial [here](https://help.github.com/articles/creating-a-pull-request/).
 
-If you already have a local fork, remember to [sync it](https://github.com/azerothcore/azerothcore-wotlk/wiki/Syncing-your-fork) before creating a new PR.
+In order to create a Pull Request, you have to fork the AzerothCore repository (via your web browser, using the top-right Fork button) and clone your fork locally.
+
+If you already have a local fork, remember to [sync it](https://github.com/azerothcore/azerothcore-wotlk/wiki/Syncing-your-fork) before creating a new Pull Request.
 
 Open a terminal and move to your local clone of the fork, then create a new branch by typing:
 
