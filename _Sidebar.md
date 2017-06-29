@@ -4,7 +4,7 @@ How-To ( master 2.x-dev )
 
 * [[Installation|Installation]]
 
-* [[Contribute|Contribute]]
+* [[Contribute|Contribute-(issue%2C-pull-request%2C-wiki)]]
 
 * [[Dealing with SQL files|Dealing-with-SQL-files]]
 
