@@ -22,17 +22,7 @@ Then use it to install the required packages:
 
 # Windows
 
-* Install Visual Studio >= 14 ( 2015 update 3 Desktop Community )  
-
-
-  If you don't find visual studio 2015 please try to install the 2015 compiler:
- 
-  https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe (32bit)
-  https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x64.exe (64bit)
- 
-  You can/should install both on a 64bit system
-  Then you've to run a clean cmake configuring generator with VS14 2015 Win64
-
+* Install Visual Studio >= 15 ( 2017 Desktop Community )  
 
 * Install [CMake](https://cmake.org/) version >= 2.8  
 
