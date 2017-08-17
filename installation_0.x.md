@@ -123,6 +123,23 @@ run the `db_assembler.sh` script:
 
 it will generate the databases under the `/bin/db_assembler/output` directory of your azerothcore sources directory.
 
+### SECTION FOR WHO CAN'T GET FULL BASED DB IN WINDOWS ###
+# STEP FOR AUTH DB:
+Go to AzerothCore\data\sql\base\db_auth 
+(AzerothCore is folder where you clone source code)
+open CMD and cd it there, in my case: ( You should complete to step to cd to db_auth folder )
+"cd D:\Wow-Sources Repos\AzerothCore\data\sql\base\db_auth"
+"D:"
+
+or more easy UI Way is shift + right click in the db_auth folder, you will see an option "open command window here"
+it would give the same result above.
+
+Now type:
+"copy /b *.sql nameofoutputsql_youwantrofl.sql"
+
+Then you can get a full based db_auth file without import one by one. Don't forget to do apply update/db_auth folder.
+Do it the same for characters and world
+
 ### Import the SQL dumps
  
 Using your MySQL client tool, import the generated SQL dumps:
