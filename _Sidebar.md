@@ -16,7 +16,7 @@ How-To ( master 2.x-dev )
 
 * [[Work with configuration files (.conf & .conf.dist)|how-to-work-with-conf-files]]
 
-* [[Extract Client Data|Extract-Client-Data]]
+* [[Extract client data (maps, mmaps, vmaps, dbc)|Extract-Client-Data]]
 
 Current supported Versions:
 
