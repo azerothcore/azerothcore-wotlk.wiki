@@ -4,7 +4,7 @@ How-To ( master 2.x-dev )
 
 * [[Installation|Installation]]
 
-* [[Contribute (issue, pull request, wiki)|Contribute]]
+* [[How to contribute (report issues, open pull requests, edit wiki)|Contribute]]
 
 * [[Dealing with SQL files|Dealing-with-SQL-files]]
 
@@ -14,7 +14,7 @@ How-To ( master 2.x-dev )
 
 * [[Create a Script|Create-a-Script]]
 
-* [[Work with .conf files|how-to-work-with-conf-files]]
+* [[Work with configuration files (.conf & .conf.dist)|how-to-work-with-conf-files]]
 
 * [[Extract Client Data|Extract-Client-Data]]
 
