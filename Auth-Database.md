@@ -1,4 +1,4 @@
-[[Database Structure|Database Structure]] > [[az_auth|az_auth]]
+[[Database Structure|Database Structure]] > [[Auth-Database|Auth-Database]]
 * [[Account|account]]
 * [[Account_access|account_access]]
 * [[Account_banned|account_banned]]
