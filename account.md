@@ -1,4 +1,5 @@
 [[Database Structure|Database Structure]] > [[Auth-Database|Auth-Database]] > [[account|account]]
+
 Column | Type | Description
 --- | --- | ---
 Id | int(10) unsigned | 
