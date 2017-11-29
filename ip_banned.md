@@ -1,16 +1,9 @@
-[[Database Structure|Database Structure]] > [[Auth-Database|Auth-Database]] > [[realmlist|realmlist]]
+[[Database Structure|Database Structure]] > [[Auth-Database|Auth-Database]] > [[ip_banned|ip_banned]]
 
 Column | Type | Description
 --- | --- | ---
-Id | int(10) unsigned | 
-Name | varchar(32) | 
-Address | varchar(255) | 
-LocalAddress | varchar(255) | 
-LocalSubnetMask | varchar(255) | 
-Port | smallint(5) unsigned | 
-Icon | tinyint(3) unsigned | 
-Flag | tinyint(3) unsigned | 
-Timezone | tinyint(3) unsigned | 
-AllowedSecurityLevel | tinyint(3) unsigned | 
-Population | float unsigned | 
-Gamebuild | int(10) unsigned | 
+Ip | varchar(15) | 
+Bandate | int(10) unsigned | 
+Unbandate | int(10) unsigned | 
+Bannedby | varchar(50) | 
+Banreason | varchar(255) | 
