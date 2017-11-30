@@ -6,6 +6,7 @@
 * [[Arena_team|arena_team]]
 * [[Arena_team_member|arena_team_member]]
 * [[Auctionhouse|auctionhouse]]
+* [[Banned_addons|banned_addons]]
 * [[Battleground_deserters|battleground_deserters]]
 * [[Bugreport|bugreport]]
 * [[Calendar_events|calendar_events]]
