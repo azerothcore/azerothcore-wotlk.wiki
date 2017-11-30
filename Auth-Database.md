@@ -4,6 +4,8 @@
 * [[Account_banned|account_banned]]
 * [[Autobroadcast|autobroadcast]]
 * [[Ip_banned|ip_banned]]
+* [[Ip2nation|ip2nation]]
+* [[Ip2nationCountries|ip2nationCountries]]
 * [[Logs|logs]]
 * [[Realmcharacters|realmcharacters]]
 * [[Realmlist|realmlist]]
