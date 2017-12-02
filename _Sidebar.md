@@ -1,4 +1,4 @@
-How-To ( master 2.x-dev ) 
+How-To ( master 3.x-dev ) 
 
 * [[Requirements|Requirements]]
 
