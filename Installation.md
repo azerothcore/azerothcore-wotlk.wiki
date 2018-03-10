@@ -135,7 +135,7 @@ Create three empty databases:
 if, for some reasons, you decide to name them differently, remember to edit your `authserver.conf` and `worldserver.conf` accordingly.
 ### Use the AzerothCore Database Assembler
 
-Move to `azerothcore/bin/db_assembler/`.
+Move to `azerothcore/apps/db_assembler/`.
 
 run the `db_assembler.sh` script:
 
