@@ -141,7 +141,7 @@ run the `db_assembler.sh` script:
 
 `bash ./db_assembler.sh`
 
-it will generate the databases under the `/bin/db_assembler/output` directory of your azerothcore sources directory.
+it will generate the databases under the `/env/dist/sql` directory of your azerothcore sources directory.
 
 ### Import the SQL dumps
  
