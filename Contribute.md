@@ -60,11 +60,13 @@ To switch back to the master branch, just type:
 
 `git checkout master`
 
+------
+**NOTE:** To test a Pull Request from another repository (a module for example), replace:
 
-NOTE: To test a Pull Request from another repository (a module for example), replace:
 `git remote add someuser https://github.com/SOMEUSER/azerothcore-wotlk.git`
 
 with:
+
 `git remote add someuser https://github.com/SOMEUSER/MODULE_NAME.git`
 
 
