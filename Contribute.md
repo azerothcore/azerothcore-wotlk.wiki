@@ -50,7 +50,7 @@ Replacing **someuser** and **branch-name** with the ones you've seen via web, ty
 
 `git fetch someuser`
 
-`git checkout -b someuser_branch-name someuser/branch-name`
+`git checkout -b someuser_branch-name  someuser/branch-name`
 
 this way you've just created and switched to a new local branch named **_someuser_branch-name_** which contains the PR changes.
 
@@ -59,6 +59,13 @@ You can now recompile your core, test the PR and give your feedback about it.
 To switch back to the master branch, just type:
 
 `git checkout master`
+
+
+NOTE: To test a Pull Request from another repository (a module for example), replace:
+`git remote add someuser https://github.com/SOMEUSER/azerothcore-wotlk.git`
+
+with:
+`git remote add someuser https://github.com/SOMEUSER/MODULE_NAME.git`
 
 
 ## How to create a Pull Request
