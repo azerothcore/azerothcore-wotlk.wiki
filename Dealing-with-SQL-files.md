@@ -74,9 +74,9 @@ Moreover, if the pending file has been created using the 1th way ( we hope so ),
 
 ### 3. Adding updates directly under updates/db_* folders ( Only for devs )
 
-if you're a dev and you need a fast and direct creation of update sql file, you can simply create an sql under the updates/db_* folders , but YOU MUST to use following guide:
+if you're a dev and you need a fast and direct creation of update sql file, you can simply create an sql under the updates/db_* folders , but YOU MUST use the following guide:
 
-1) create a file following the chronological version requirements: [[chronological-versioning]]
+1) create a file following the chronological version requirements: [[Chronological versioning|sql-Versioning#chronological-versioning]]
 
 2) insert your queries ( that must fully of course )
 
