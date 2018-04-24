@@ -5,7 +5,7 @@ Azerothcore has 4 ways of interfacing with the world server.
 - In Game
 - The Console
 - Telnet (RA)
-- HTTP (SOAP)
+- HTTP (SOUP)
 
 The in game menus and the console are pretty self explanatory, however you are not always able to administer the server locally nor do the first two options provide many opportunities for automation. If you want to provide a way to access your server remotely, or let software manage it then you have two options.
 
