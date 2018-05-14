@@ -1,14 +1,14 @@
-Before start we suggest you to read [[Documentation about modular structure|The-Modular-Structure]] to understand them in depth
+Before start we suggest you to read [[Documentation about modular structure|The-Modular-Structure]] to understand the way AzerothCore works.
 
 ## **How to create a module**
 
-**Here you are an example of Skeleton module: [https://github.com/azerothcore/skeleton-module](https://github.com/azerothcore/skeleton-module)**
+**Here you have a template of a module: [https://github.com/azerothcore/skeleton-module](https://github.com/azerothcore/skeleton-module)**
 
 ### **The Basis**
 
-1. create a folder inside modules/ directory
+1. Create a folder inside modules/ directory
 
-2. create a CMakeLists.txt file in the root path of your module
+2. Create a CMakeLists.txt file in the root path of your module
 it will be automatically detected by cmake when you [re]configure your project.
 
 3. Now you can develop add anything to the main project, such as some scripts or 
