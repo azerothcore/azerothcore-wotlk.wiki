@@ -18,6 +18,11 @@ Make sure your system fits with the [Requirements](Requirements.md).
 
 Before running the CMake command, replace `/home/youruser/azeroth-server/` with the path of the server installation (where you want to place the compiled binaries).
 
+** CMAKE OPTIONS **
+
+Check the options here if you know what you're doing: [CMake options](https://github.com/azerothcore/azerothcore-wotlk/wiki/Cmake-options)
+
+
 **CMake on Linux:**
 
 `cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRIPTS=1`
