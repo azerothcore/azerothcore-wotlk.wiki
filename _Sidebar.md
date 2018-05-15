@@ -42,6 +42,8 @@ Documentation
 
 * [[Database Structure|database-structure]]
 
+* [[CMake options|CMake-options]]
+
 Archive
 
 * [[Original SC Description|Original-SunwellCore-Description]]
