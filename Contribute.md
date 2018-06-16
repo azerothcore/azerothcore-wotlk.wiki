@@ -40,7 +40,9 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 
     git branch my_pull_request_branch
     git checkout my_pull_request_branch
-    git pull origin pull/817/head
+    git pull origin pull/???/head
+
+Replace "???" by the number of the Pull Request (in the URL, example https://github.com/azerothcore/azerothcore-wotlk/pull/928 ).
 
 This creates a new branch `my_pull_request_branch`, then it switches to that branch, then it downloads the pull request into that branch.
 
