@@ -37,10 +37,11 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 ## How to test a Pull Request
 
 1) First method (easy and quick):
-
-    git branch my_pull_request_branch
-    git checkout my_pull_request_branch
-    git pull origin pull/???/head
+```
+git branch my_pull_request
+git checkout my_pull_request
+git pull origin pull/817/head
+```
 
 Replace "???" by the number of the Pull Request (in the URL, example https://github.com/azerothcore/azerothcore-wotlk/pull/928 ).
 
