@@ -36,6 +36,20 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 
 ## How to test a Pull Request
 
+1) First method (easy and quick):
+
+    git branch my_pull_request_branch
+    git checkout my_pull_request_branch
+    git pull origin pull/817/head
+
+This creates a new branch `my_pull_request_branch`, then it switches to that branch, then it downloads the pull request into that branch.
+
+After that, you can compile and import the database changes, and once you have done your tests, you can switch back to your `master` branch with `git checkout master`.
+
+NOTE: You can also do all your testings in the same branch. This branch can be deleted safely anyway.
+
+2) Second method (official):
+
 Open the PR web page picking it from the [list](https://github.com/azerothcore/azerothcore-wotlk/pulls).
 
 Just below the title there is such a label:
