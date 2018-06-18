@@ -148,6 +148,8 @@ run the `db_assembler.sh` script:
 
 it will generate the databases under the `/env/dist/sql` directory of your azerothcore sources directory.
 
+Note: The database assembler does not support spaces in the path.
+
 ### Import the SQL dumps
  
 Using your MySQL client tool, import all generated mysql files in this order:
