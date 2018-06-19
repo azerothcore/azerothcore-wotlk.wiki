@@ -1,6 +1,6 @@
 ## 1) Installing the requirements
 
-Make sure your system fits with the [Requirements](Requirements.md).
+Make sure your system fits with the [Requirements](Requirements).
 
 
 ## 2) Getting the source files
@@ -156,6 +156,15 @@ Using your MySQL client tool, import all generated mysql files in this order:
 
 base -> updates -> custom ( if any )
 
+### Configure your auth.realmlist table
+
+In the `auth` database, you must fill the `realmlist` table with your connection info.
+It must corresponds with your configuration file (for realmid, flag and realmzone).
+
+	Address: 127.0.0.1 OR <Your LOCAL NETWORK ip>  OR <Your PUBLIC NETWORK ip>
+	Port :	worldserver port
+
+
 ## 7) Starting the servers
 
 ### GNU/Linux and Mac OS X
@@ -174,3 +183,8 @@ in the other one:
 ### Windows
 
 Run `worldserver.exe` and `authserver.exe` from `CMAKE_INSTALL_PREFIX`.
+
+
+## 8) Connecting to the server
+
+Edit your `realmlist.wtf` and add the IP you set in the realmlist table (and the port if needed). Then you can connect with a newly made account or the test accounts (`test1` to `test10`, with password `a`)
