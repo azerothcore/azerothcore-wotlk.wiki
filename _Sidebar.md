@@ -14,7 +14,7 @@ How-To ( master 2.x-dev )
 
 * [[Create a Module|Create-a-Module]]
 
-* [[Create a Script|Create-a-Script]]
+* [[Create your first Script|Create-a-Script]]
 
 * [[Work with configuration files (.conf & .conf.dist)|how-to-work-with-conf-files]]
 
