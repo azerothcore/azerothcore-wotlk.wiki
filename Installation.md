@@ -115,8 +115,12 @@ Go to the directory of your azeroth server (e.g. `/home/youruser/azeroth-server`
 
 Two options to choose from:
 
-* [[Extract Client Data]] from your own WOW client with AzerothCore extractors
-* OR download from here: [mega link](https://mega.nz/#F!pJIylKRL!Qb7AI7pMsugji5TMnXQJuQ)
+#### 1) [[Extract Client Data]] from your own WOW client with AzerothCore extractors
+#### 2) Or download directly from mega with the links below:
+
+- [From 12/15/17 to 07/13/18](https://mega.nz/#F!pJIylKRL!Qb7AI7pMsugji5TMnXQJuQ)(before commit _a18d1474a3691f34b763925ff2cc922828394e42_)
+- [From 07/13/18 to now](https://mega.nz/#!z84xjLST!-PHFXbFRppdez_SxxRdodNYTv2Fs70Oe4XcVNXtO12w)
+
 
 Extract all the archives and place the extracted `dbc`, `maps`, `mmaps`, `vmaps` directories inside the data directory.
 
