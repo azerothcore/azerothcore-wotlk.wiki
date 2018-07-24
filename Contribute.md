@@ -43,7 +43,7 @@ git checkout my_pull_request
 git pull origin pull/???/head
 ```
 
-Replace "???" by the Pull Request's number (it can be found in the URL, example for https://github.com/azerothcore/azerothcore-wotlk/pull/928 --> `git pull origin pull/928/head`). *Note: if you get an error `fatal: Couldn't find remote ref pull/??/head`, it means you must change the name of your remote, so the command would be `git pull my_remote pull/???/head`
+Replace "???" by the Pull Request's number (it can be found in the URL, example for https://github.com/azerothcore/azerothcore-wotlk/pull/928 --> `git pull origin pull/928/head`). *Note: if you get an error `fatal: Couldn't find remote ref pull/??/head`, it means you must change the name of your remote, so the command would be `git pull my_remote pull/???/head`*
 
 This creates a new branch `my_pull_request_branch`, then it switches to that branch, then it downloads the pull request into that branch.
 
