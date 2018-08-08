@@ -30,13 +30,13 @@ This kind of procedure is pretty simple and allow any kind of dev, but also test
 
 We can proceed by steps:
 
-1. go into **data/sql/updates** and choose the pending folder of the database that you have to create the sql file.
+1. Go into **data/sql/updates** and choose the **pending** folder corresponding to the database you apply your SQL to (pending_db_auth or pending_db_characters or pending_db_world).
 
-2. run the create_sql.sh script with your bash console ( git bash on windows, the terminal on unix / osx )
+2. Run the create_sql.sh script with your bash console. On **Windows**: Use `git bash` (right click on the file). On **Unix/Linux/OSX**: run it from the terminal directly or with "bash create_sql.sh" or execute it with a double click.
 
-3. now you'll have a file called **rev_[a_long_number].sql** , you can open it and add your queries
+3. Now you'll have a file called **rev_[a_long_number].sql** , you can open it and add your queries into.
 
-4. commit and push. If you are not a dev now you've to create the PR.
+4. Commit with Git and push to github. Follow our tutorial to create a Pull Request.
 
 substantially your job is terminated, read [#import-system-for-pending-sql-files](#import-system-for-pending-sql-files) to know what will happen to your files
 
