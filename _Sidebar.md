@@ -6,7 +6,7 @@ How-To ( master 2.x-dev )
 
 * [[Creating Accounts|Creating-Accounts]]
 
-* [[How to contribute (report issues, open pull requests, edit wiki)|Contribute]]
+* [[How to contribute (report issues, test or create pull requests, edit wiki)|Contribute]]
 
 * [[Dealing with SQL files|Dealing-with-SQL-files]]
 
