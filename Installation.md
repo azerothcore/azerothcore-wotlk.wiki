@@ -152,7 +152,7 @@ run the `db_assembler.sh` script:
 
 it will generate the databases under the `/env/dist/sql` directory of your azerothcore sources directory.
 
-Note: The database assembler does not support spaces in the path.
+**Note:** The database assembler (and probably all our bash scripts) does not support empty spaces in your directory's path.
 
 ### Import the SQL dumps
  
