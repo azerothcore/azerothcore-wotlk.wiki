@@ -13,7 +13,8 @@ Joindate | timestamp |
 Last_ip | varchar(15) | 
 Failed_logins | int(10) unsigned | 
 Locked | tinyint(3) unsigned | 
-Last_login | timestamp | 
+Last_login | timestamp |
+totaltime | int(10) unsigned [0] | total time played on all characters
 Online | tinyint(3) unsigned | 
 Expansion | tinyint(3) unsigned | 
 Mutetime | bigint(20) | 
