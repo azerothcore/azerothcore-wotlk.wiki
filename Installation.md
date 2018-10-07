@@ -5,13 +5,21 @@ Make sure your system fits with the [Requirements](Requirements).
 
 ## 2) Getting the source files
 
-Clone only the master branch (smaller size and quicker - recommended):
+Choose one of the following method:
 
-`git clone https://github.com/azerothcore/azerothcore-wotlk.git --branch master --single-branch azerothcore`
 
-Or clone the entire repository:
+```
+1) Clone only the master branch + full history (smaller size - recommended):
+git clone https://github.com/azerothcore/azerothcore-wotlk.git --branch master --single-branch azerothcore
 
-`git clone https://github.com/azerothcore/azerothcore-wotlk.git azerothcore`
+2) Clone only the master branch + no previous history (smallest size):
+git clone https://github.com/azerothcore/azerothcore-wotlk.git --branch master --single-branch azerothcore --depth 1
+
+3) Clone all branches and all history:
+git clone https://github.com/azerothcore/azerothcore-wotlk.git azerothcore
+```
+
+Note: use `git fetch --unshallow` to download all missing history if you chose option 2.
 
 
 ## 3) Compiling
