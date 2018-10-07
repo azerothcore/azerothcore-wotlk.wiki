@@ -6,9 +6,11 @@ Make sure your system fits with the [Requirements](Requirements).
 ## 2) Getting the source files
 
 Clone only the master branch (smaller size and quicker - recommended):
+
 `git clone https://github.com/azerothcore/azerothcore-wotlk.git --branch master --single-branch azerothcore`
 
 Or clone the entire repository:
+
 `git clone https://github.com/azerothcore/azerothcore-wotlk.git azerothcore`
 
 
