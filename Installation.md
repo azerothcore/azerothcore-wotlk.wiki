@@ -19,7 +19,7 @@ git clone https://github.com/azerothcore/azerothcore-wotlk.git --branch master -
 git clone https://github.com/azerothcore/azerothcore-wotlk.git azerothcore
 ```
 
-Note: use `git fetch --unshallow` to download all missing history if you chose option 2.
+Note: If you want to get the full history back, use `git fetch --unshallow` (if you chose option 2).
 
 
 ## 3) Compiling
