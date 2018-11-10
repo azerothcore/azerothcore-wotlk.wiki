@@ -108,9 +108,14 @@ Now add your changes to the code.
 
 Then you can commit your changes and push them:
 
-`git commit -am "Commit message here"`
-
-`git push my-branch`
+```
+## Select all your modified files
+git add .
+## Commit your changes (you can simply type "git commit -v" too)
+git commit -v -m "Commit message here"
+## origin = your git remote (the url of your fork)
+git push origin my-branch
+```
 
 Now via web open your repository, switch to your new branch and click to _New pull request_
 
