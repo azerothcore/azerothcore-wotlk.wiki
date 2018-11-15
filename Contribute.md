@@ -117,9 +117,9 @@ git commit -v -m "Commit message here"
 git push origin my-branch
 ```
 
-Now via web open your repository, switch to your new branch and click to _New pull request_
+Now via web open your repository, switch to your new branch and click on _New pull request_ and compare our original repo/master branch with your fork/my-branch.
 
-IMPORTANT: remember to create **one separate PR for each feature/fix (so use a separate branch for each PR)**
+**IMPORTANT:** remember to create **one separate PR for each feature/fix (use a separate branch for each PR)**
 
 ### Giving credit to the author of code
 
