@@ -43,7 +43,9 @@ git checkout my_pull_request
 git pull origin pull/???/head
 ```
 
-Replace "???" by the Pull Request's number (it can be found in the URL, example for https://github.com/azerothcore/azerothcore-wotlk/pull/928 --> `git pull origin pull/928/head`).
+Replace:
+- `my_pull_request` by an arbitrary name of your choice to identify the branch
+- `???` by the Pull Request's number (it can be found in the URL, example for https://github.com/azerothcore/azerothcore-wotlk/pull/928 --> `git pull origin pull/928/head`).
 
 ***Note**: if you get an error `fatal: Couldn't find remote ref pull/??/head`, it means you must change the name of your remote, so the command would be `git pull my_remote pull/???/head`, in fact you can simply replace `origin` with the repository url like `git pull https://github.com/azerothcore/azerothcore-wotlk/ pull/???/head`*
 
@@ -55,7 +57,9 @@ After that, you can compile and import the database changes, and once you have d
 
 ***Note**: You can also do all your testings in the same branch. This branch can be deleted safely anyway.*
 
-#### 2) Second method (official):
+#### 2) Second method:
+
+***WARNING:** This method will switch your core to a copy of the PR author's branch, which means testing old Pull Requests equals testing an old AzerothCore.*
 
 Open the PR web page picking it from the [list](https://github.com/azerothcore/azerothcore-wotlk/pulls).
 Just below the title there is such a label:
