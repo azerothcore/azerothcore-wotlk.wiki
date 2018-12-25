@@ -8,6 +8,8 @@
 ### Ubuntu
 `sudo apt-get install git cmake make gcc g++ clang libmysqlclient-dev libssl-dev libbz2-dev libreadline-dev libncurses-dev mysql-server libace-6.* libace-dev`
 
+Note: on latest versions of Ubuntu the default mysql version is 5.7. If you're using this version, [read this](https://github.com/azerothcore/azerothcore-wotlk/wiki/Requirements#mysql-57).
+
 # Mac OS X
 
 Install XCode using the App Store, then open the terminal and type:
