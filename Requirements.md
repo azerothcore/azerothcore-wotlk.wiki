@@ -24,7 +24,7 @@ Then use it to install the required packages:
 
 `brew install openssl readline cmake ace coreutils bash bash-completion md5sha1sum mysql56`
 
-`brew link mysql56`
+`brew link mysql56 --force`
 
 # Windows
 
