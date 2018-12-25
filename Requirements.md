@@ -12,7 +12,7 @@
 
 Install XCode using the App Store, then open the terminal and type:
 
-`xcodeselect --install`
+`xcode-select --install` 
 
 For those who don't have [Homebrew](http://brew.sh/) installed, you can easily install it typing:
 
