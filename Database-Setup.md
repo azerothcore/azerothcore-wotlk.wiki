@@ -35,4 +35,10 @@ Create three empty databases:
 
 ### Importing the SQL files
 
-TODO
+The SQL files are located under `/data/sql/` directory.
+
+In `data/sql/base` there are the files to create the base structure & contents for the 3 database (world, auth and characters).
+
+Similarly, in `data/sql/updates` there are the updates that our developers add with time.
+
+Importing those files manually one by one is a long process that can be automated. The script `apps/db_assembler/db_assembler.sh` allows you to assemble those files (i.e. merge them together), so the process of importing them will be faster.
