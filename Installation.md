@@ -141,7 +141,19 @@ Extract all the archives and place the extracted `dbc`, `maps`, `mmaps`, `vmaps`
 
 ## 6) Setting up the database
 
+### Base DB setup
 Follow these instructions: [Database Setup](Database-Setup).
+
+Remember to edit your `authserver.conf` and `worldserver.conf` accordingly to your database names.
+
+### Configure your auth.realmlist table
+
+In the `auth` database, you must fill the `realmlist` table with your connection info.
+It must corresponds with your configuration file (for realmid, flag and realmzone).
+
+	Address: 127.0.0.1 OR <Your LOCAL NETWORK ip>  OR <Your PUBLIC NETWORK ip>
+	Port :	worldserver port
+
 
 ## 7) Starting the servers
 
