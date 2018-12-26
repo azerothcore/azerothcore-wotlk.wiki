@@ -144,7 +144,13 @@ Extract all the archives and place the extracted `dbc`, `maps`, `mmaps`, `vmaps`
 ### Base DB setup
 Follow these instructions: [Database Setup](Database-Setup).
 
-Remember to edit your `authserver.conf` and `worldserver.conf` accordingly to your database names.
+**Note**: by default, database names are configured to be named:
+
+- `acore_characters`
+- `acore_auth`
+- `acore_world`
+
+ if, for some reasons, you decide to name them differently, remember to edit your `authserver.conf` and `worldserver.conf` accordingly.
 
 ### Configure your auth.realmlist table
 
