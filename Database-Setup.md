@@ -15,6 +15,7 @@ You can setup the database manually or using the automated script.
 
 - Run `bash apps/db_assembler/db_assembler.sh`
 - Select `import-all: Assemble & Import all`
+- Once the process is finished, you can exit the script.
 
 ##  Setup the DB using the automated script manually
 
