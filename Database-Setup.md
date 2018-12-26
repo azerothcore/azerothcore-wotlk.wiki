@@ -1,10 +1,10 @@
 You can setup the database manually or using the automated script.
 
-# Setup the DB using the automated script (recommended)
+## Setup the DB using the automated script (recommended)
 
 TODO
 
-#  Setup the DB using the automated script manually
+##  Setup the DB using the automated script manually
 
 ### MySQL client tool
 
