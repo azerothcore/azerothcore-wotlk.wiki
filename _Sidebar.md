@@ -4,6 +4,8 @@ How-To ( master 2.x-dev )
 
 * [[Installation|Installation]]
 
+* [[Database Setup|Database-Setup]]
+
 * [[Creating Accounts|Creating-Accounts]]
 
 * [[How to contribute (report issues, test or create pull requests, edit wiki)|Contribute]]
