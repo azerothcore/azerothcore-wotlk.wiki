@@ -31,11 +31,4 @@ Using your MySQL client tool, import all generated mysql files in this order:
 
 base -> updates -> custom ( if any )
 
-### Configure your auth.realmlist table
-
-In the `auth` database, you must fill the `realmlist` table with your connection info.
-It must corresponds with your configuration file (for realmid, flag and realmzone).
-
-	Address: 127.0.0.1 OR <Your LOCAL NETWORK ip>  OR <Your PUBLIC NETWORK ip>
-	Port :	worldserver port
 
