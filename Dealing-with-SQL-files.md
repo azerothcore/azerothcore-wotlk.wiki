@@ -38,7 +38,7 @@ We can proceed by steps:
 
 4. Commit with Git and push to github. Follow our tutorial to create a Pull Request.
 
-substantially your job is terminated, read [#import-system-for-pending-sql-files](#import-system-for-pending-sql-files) to know what will happen to your files
+Read [#import-system-for-pending-sql-files](#import-system-for-pending-sql-files) to know what will happen to your files
 
 #### [ALTERNATIVE] Create versioned sql manually
    N.B. Eventually, you can also manually create the sql file without using the script ( But if you have problem with please report it ). The steps are the following:
