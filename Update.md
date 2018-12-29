@@ -14,4 +14,7 @@ For example, in Linux/Mac you just have to `cd build;` and run `make -j 4; make 
 
 ## 3) Update the Database
 
-TODO
+Import the **new** sql update files (located at https://github.com/azerothcore/azerothcore-wotlk/tree/master/data/sql/updates) to each database.
+
+IMPORTANT: you only have to import the new files (i.e. only the ones that have been downloaded while updating your source files).
+
