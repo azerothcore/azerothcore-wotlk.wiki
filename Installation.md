@@ -132,8 +132,9 @@ Two options to choose from:
 #### A) [[Extract Client Data]] from your own WOW client with AzerothCore extractors
 #### B) (Easier) Download directly from mega with the links below:
 
-- [From 07/18/18 to now](https://mega.nz/#!utg3hKJL!TtSzcWxVkvxF4HJvor8LFWhrBwwpH2pHpI-xHGr-HZo) ( choose this version if you are installing AzerothCore for the first time )
-- [From 12/15/17 to 07/13/18](https://mega.nz/#F!pJIylKRL!Qb7AI7pMsugji5TMnXQJuQ)(before commit _a18d1474a3691f34b763925ff2cc922828394e42_)
+- [From 03/01/19 to now](https://mega.nz/#F!Am4DBKCR!o9Qj_xFLfsg4sczqg0xq2A) ( choose this version if you are installing AzerothCore for the first time )
+- [From 07/18/18 to 03/01/19](https://mega.nz/#!utg3hKJL!TtSzcWxVkvxF4HJvor8LFWhrBwwpH2pHpI-xHGr-HZo) (before commit 59d4e1d3a806a4f2f48f535be366bde1b24d737e ) 
+- For older versions, check out this page's history.
 
 
 
