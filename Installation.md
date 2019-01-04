@@ -26,9 +26,11 @@ Note: If you want to get the full history back, use `git fetch --unshallow` (if 
 
 ### Compiling on GNU/Linux or Mac OS X
 
-`cd azerothcore`
-
-`mkdir build; cd build`
+```
+cd azerothcore
+mkdir build
+cd build
+```
 
 Before running the CMake command, replace `/home/youruser/azeroth-server/` with the path of the server installation (where you want to place the compiled binaries).
 
@@ -39,13 +41,16 @@ Check the options here if you know what you're doing: [CMake options](https://gi
 
 **CMake on Linux:**
 
+At this point, you must be in your "build/" directory.
+
 `cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRIPTS=1`
 
 Then, replacing `4` with the number of threads that you want to execute, type:
 
-`make -j 4`
-
-`make install`
+```
+make -j 4
+make install
+```
 
 **CMake on Mac OS X:**
 
