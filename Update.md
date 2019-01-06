@@ -16,9 +16,11 @@ For example, in Linux/Mac you just have to `cd build;` and run `make -j 4; make 
 
 **If you are updating your production environment, BACKUP your databases BEFORE updating them!**
 
-Import the **new** sql update files (located at https://github.com/azerothcore/azerothcore-wotlk/tree/master/data/sql/updates) to each database.
+You need to import the **new** sql update files (located at https://github.com/azerothcore/azerothcore-wotlk/tree/master/data/sql/updates) to each database.
 
-To automated this process you can use the db-assembler bash script (bin/acore-db-asm).
+To automated this process you can use the db-assembler bash script `bash apps/db_assembler/db_assembler.sh`.
 
-IMPORTANT: you only have to import the new files (i.e. only the ones that have been downloaded while updating your source files).
+![](https://user-images.githubusercontent.com/75517/50738699-6912ee80-11d7-11e9-95ea-667baa0bda70.png)
+
+IMPORTANT: remember to properly set your `conf/config.sh` file before using the `db_assembler.sh` script
 
