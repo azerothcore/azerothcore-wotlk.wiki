@@ -1,3 +1,7 @@
+This tutorial explains how to compile and install AzerothCore in your host system. it is also possible to [use AzerothCore with Docker](https://github.com/azerothcore/azerothcore-wotlk/tree/master/docker).
+
+For macOS users: the build on mac is currently broken (see [this issue](https://github.com/azerothcore/azerothcore-wotlk/issues/122)), but you can still use AzerothCore on macOS with Docker.
+
 ## 1) Installing the requirements
 
 Make sure your system fits with the [Requirements](Requirements).
