@@ -6,9 +6,9 @@ How-To ( master 2.x-dev )
 
 * [[Database Setup|Database-Setup]]
 
-* [[Update|Update]]
+* [[Update your core|Update]]
 
-* [[Creating Accounts|Creating-Accounts]]
+* [[Create Accounts|Creating-Accounts]]
 
 * [[How to contribute (report issues, test or create pull requests, edit wiki)|Contribute]]
 
