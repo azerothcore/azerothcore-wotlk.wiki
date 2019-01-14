@@ -65,7 +65,7 @@ Remember to:
   - **Good** example: `After importing the sql updates, I get the error "XXX"`
 
 - Don't forget the [azerothcore] tag
-![image](https://user-images.githubusercontent.com/75517/51132313-364da380-1832-11e9-8483-3bb6898d438a.png)
+  - ![image](https://user-images.githubusercontent.com/75517/51132313-364da380-1832-11e9-8483-3bb6898d438a.png)
 
 - Link your question in the #support-general channel of our [Discord chat](https://discordapp.com/channels/217589275766685707/284406375495368704)
 
