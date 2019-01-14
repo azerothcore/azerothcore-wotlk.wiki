@@ -56,7 +56,7 @@ There is already a question and answer for that! Let's upvote the guys who asked
 
 ## How to ask new questions
 
-What if you can't find a question related to my specific problem? **Let's open a new question**.
+What if you can't find a question related to my specific problem? **Let's [open a new question](https://stackoverflow.com/questions/ask)**.
 
 Remember to:
 
@@ -70,4 +70,11 @@ Remember to:
 - Link your question in the #support-general channel of our [Discord chat](https://discordapp.com/channels/217589275766685707/284406375495368704)
 
 
+### Share your knowledge!
+
+Do you have anything to share with the community? Do you feel like some information could be useful to someone else (or to yourself in the future)? Have you solved a problem that took a while to figure out?
+
+Ask a question on StackOverflow and then answer it! Is it allowed? Yes it is! Read this:
+
+https://stackoverflow.com/help/self-answer
 
