@@ -125,6 +125,10 @@ Now via web open your repository, switch to your new branch and click on _New pu
 
 **IMPORTANT:** remember to create **one separate PR for each feature/fix (use a separate branch for each PR)**
 
+### Describe the testing steps
+
+Please describe how other users should test your PR. This way people can easily check it and it will be faster to be merged.
+
 ### Giving credit to the author of code
 
 If you want to submit code written by someone else, you can give credits to the author when you commit:
