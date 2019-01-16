@@ -1,5 +1,9 @@
 How-To ( master 2.x-dev ) 
 
+* [[Install with Docker|Install-with-Docker]]
+
+Install on your System:
+
 * [[Requirements|Requirements]]
 
 * [[Installation|Installation]]
@@ -7,6 +11,8 @@ How-To ( master 2.x-dev )
 * [[Database Setup|Database-Setup]]
 
 * [[Update your core|Update]]
+
+Other:
 
 * [[Create Accounts|Creating-Accounts]]
 
