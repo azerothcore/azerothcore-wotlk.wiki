@@ -70,8 +70,23 @@ Docker will build and run your containers. Meanwhile you will see messages like:
 
 **Don't panic**. Your server processes are simply waiting for the database container to be ready, it can take a while (depends on your machine).
 
+Your server will be up and running shortly. The default password of the root DB user will be `password`.
 
 # FAQ
 *Faq? Faq you!*
 
-**I WILL WRITE SOME FAQs SOON!**
+### Where are the etc and logs folders of my server?
+
+By default they are located in `docker/authserver/` and `docker/worldserver/`.
+
+### How can I change the server configuration?
+
+You can copy the file `.env.dist`, renaming the copy in `.env` and editing it accordingly to your needs.
+
+In the `.env` file you can configure:
+
+- the location of the `data`, `etc` and `logs` folders
+- the open ports
+- the MySQL root password
+
+Then your `docker-compose up` will automatically locate the `.env` with your custom settings.
