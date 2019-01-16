@@ -45,19 +45,19 @@ Put your data files into the `docker/worldserver/data/` folder that is inside `a
 
 ## Installation
 
-1) Generate your server configuration files:
+**1) Generate your server configuration files:**
 
 ```
 ./bin/acore-docker-generate-etc
 ```
 
-2) Compile AzerothCore:
+**2) Compile AzerothCore:**
 ```
 ./bin/acore-docker-build
 ```
 This will take a while. Meanwhile you can go and drink a glass of wine :wine_glass:
 
-3) Run the containers
+**3) Run the containers**
 ```
 docker-compose up
 ```
