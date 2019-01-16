@@ -1,18 +1,77 @@
-TODO: THIS DOCUMENT IS JUST A DRAFT, WILL BE UPDATED SOON
+Installing AzerothCore using Docker is a simplified procedure that has several benefits:
 
-First put your data files into `docker/worldserver/data/`
+- It's very easy! Docker will do all the dirty work for you.
+- It can be done in all operating systems where Docker is available (including **Windows**, **GNU/Linux**, **macOS**)
+- You don't need to install many dependencies (forget about _visual studio_, _cmake_, _mysql_, etc.. they are **NOT** required)
+- There are many other [benefits when using Docker](https://www.google.com/search?q=docker+benefits)
 
-Run the following commands:
+## Software requirements
 
+The only requirements are [git](https://git-scm.com/download/) and Docker.
+
+ - For Windows and Mac users: install [Docker Desktop](https://www.docker.com/products/docker-desktop) (it includes Docker Compose)
+ - For GNU/Linux users: install [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu) and [Docker Compose](https://docs.docker.com/compose/install/)
+
+Before going further, make sure you have `docker` and `docker-compose` installed in your system by typing in a terminal:
+
+```
+docker --version
+```
+```
+docker-compose --version
+```
+
+You should see a similar output:
+
+![image](https://user-images.githubusercontent.com/75517/51273280-a132e200-19cc-11e9-914e-d54610f43ad6.png)
+
+**Note for Windows users**: you can use **git-bash** (the shell included in git) as a terminal.
+
+## Clone the AzerothCore repository
+
+You need to clone the AzerothCore repository (or use your own fork):
+
+```
+git clone https://github.com/azerothcore/azerothcore-wotlk.git
+```
+
+Now cd into the main directory using `cd azerothcore-wotlk`. **All commands will have to be run from this position**.
+
+## WoW Client Data files
+
+You also need to have the data files. Check the step "5) Download the data files" from the [installation guide](https://github.com/azerothcore/azerothcore-wotlk/wiki/Installation#5-download-the-data-files).
+
+Put your data files into the `docker/worldserver/data/` folder that is inside `azerothcore-wotlk`.
+
+## Installation
+
+1) Generate your server configuration files:
 
 ```
 ./bin/acore-docker-generate-etc
 ```
 
+2) Compile AzerothCore:
 ```
 ./bin/acore-docker-build
 ```
+This will take a while. Meanwhile you can go and drink a glass of wine :wine_glass:
 
+3) Run the containers
 ```
 docker-compose up
 ```
+
+Docker will build and run your containers. Meanwhile you will see messages like:
+
+> Could not connect to MySQL database at 127.0.0.1: Can't connect to MySQL server on '127.0.0.1' (111)
+
+> Retrying in 10 seconds...
+
+**Don't panic**. Your server processes are simply waiting for the database container to be ready, it can take a while (depends on your machine).
+
+
+# FAQ
+*Faq? Faq you!*
+
+TODO
