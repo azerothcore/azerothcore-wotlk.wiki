@@ -4,16 +4,13 @@ First put your data files into `docker/worldserver/data/`
 
 Run the following commands:
 
+
 ```
-cp docker/worldserver/etc/worldserver.conf.dockerdist docker/worldserver/etc/worldserver.conf
+./bin/acore-docker-generate-etc
 ```
 
 ```
-cp docker/authserver/etc/authserver.conf.dockerdist docker/authserver/etc/authserver.conf
-```
-
-```
-bash bin/acore-docker-build
+./bin/acore-docker-build
 ```
 
 ```
