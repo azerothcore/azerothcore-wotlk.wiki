@@ -1,6 +1,8 @@
 TODO: THIS DOCUMENT IS JUST A DRAFT, WILL BE UPDATED SOON
 
-- Put your data files into `docker/worldserver/data/`
+First put your data files into `docker/worldserver/data/`
+
+Run the following commands:
 
 ```
 cp docker/worldserver/etc/worldserver.conf.dockerdist docker/worldserver/etc/worldserver.conf
