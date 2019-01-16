@@ -74,4 +74,4 @@ Docker will build and run your containers. Meanwhile you will see messages like:
 # FAQ
 *Faq? Faq you!*
 
-TODO
+**I WILL WRITE SOME FAQs SOON!**
