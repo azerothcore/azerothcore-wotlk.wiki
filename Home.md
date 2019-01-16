@@ -1,3 +1,4 @@
 Welcome to the AzerothCore project wiki!
 
-[Installation guide](https://github.com/AzerothCore/azerothcore-wotlk/wiki/Installation)
+- [Traditional setup guide](https://github.com/AzerothCore/azerothcore-wotlk/wiki/Installation)
+- [Docker setup guide](https://github.com/azerothcore/azerothcore-wotlk/wiki/Install-with-Docker)
