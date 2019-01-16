@@ -76,7 +76,9 @@ Your server will be up and running shortly. The default password of the root DB 
 
 For server administrators, we recommend to read the [Docker documentation](https://docs.docker.com/) as well as the [Docker Compose reference](https://docs.docker.com/compose/reference/overview/).
 
-If you want to be an administrator of an AzerothCore production server, it helps if you master the basics of Docker usage. Feel free to ask questions on [StackOverflow](https://stackoverflow.com/) and link them in the **#support-docker** channel of our [Discord chat](https://stackoverflow.com/questions/tagged/azerothcore). We will be happy to help you!
+If you want to be an administrator of an AzerothCore production server, it helps if you master the basics of Docker usage.
+
+Feel free to ask questions on [StackOverflow](https://stackoverflow.com/) and link them in the **#support-docker** channel of our [Discord chat](https://stackoverflow.com/questions/tagged/azerothcore). We will be happy to help you!
 
 # FAQ
 *Faq? Faq you!*
