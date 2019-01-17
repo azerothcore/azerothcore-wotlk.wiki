@@ -12,7 +12,7 @@ The only requirements are [git](https://git-scm.com/download/) and Docker.
 #### New Operating Systems [recommended]:
 - For GNU/Linux install [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu) and [Docker Compose](https://docs.docker.com/compose/install/)
 - For macOS 10.12+ Sierra and newer version install [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac)
-- For Windows 10 install [Docker Desktop](https://www.docker.com/products/docker-desktop)
+- For Windows 10 install [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 
 #### Old Operating Systems:
 - For macOS older than 10.11 El Capitan and older install [Docker Toolbox for Mac](https://docs.docker.com/toolbox/toolbox_install_mac/)
