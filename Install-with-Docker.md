@@ -135,6 +135,16 @@ In the `.env` file you can configure:
 
 Then your `docker-compose up` will automatically locate the `.env` with your custom settings.
 
+### How can I start, stop, create and destroy my containers?
+
+- The `docker-compose start` will start your existing containers.
+
+- The `docker-compose stop` will stop your containers, but it won’t remove them.
+
+- The `docker-compose up` builds (re)creates, and starts your containers.
+
+- The `docker-compose` down command will stop your containers, but it also removes the stopped containers as well as any networks that were created.
+
 ### How can I run commands in the worldserver console?
 
 You can easily attach/detach from the worldserver console.
