@@ -15,7 +15,7 @@ The only requirements are [git](https://git-scm.com/download/) and Docker.
 - For Windows 10 install [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
 #### Old Operating Systems:
-- For macOS older than 10.12 (before Sierra) [Docker Toolbox for Mac](https://docs.docker.com/toolbox/toolbox_install_mac/)
+- For macOS older than 10.11 El Capitan and older install [Docker Toolbox for Mac](https://docs.docker.com/toolbox/toolbox_install_mac/)
 - For Windows 7/8/8.1 install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/)
 
 
