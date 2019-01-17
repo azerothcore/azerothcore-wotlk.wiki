@@ -105,3 +105,14 @@ In the `.env` file you can configure:
 - the MySQL root password
 
 Then your `docker-compose up` will automatically locate the `.env` with your custom settings.
+
+### How can I run commands in the worldserver console?
+
+You can easily attach/detach from the worldserver console.
+First of all, type `docker-compose ps` to know the name of your worldserver container, it should be something like `azerothcore-wotlk_ac-worldserver_1`.
+
+**To attach**: open a new terminal tab and type `docker attach azerothcore-wotlk_ac-worldserver_1`
+
+**To detach**: open a new terminal tab and press `ctr+p` and `ctrl+q`.
+
+Do **NOT** try to detach using `ctrl+c` or you will kill your worldserver process!
