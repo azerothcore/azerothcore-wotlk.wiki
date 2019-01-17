@@ -9,8 +9,15 @@ Installing AzerothCore using Docker is a simplified procedure that has several b
 
 The only requirements are [git](https://git-scm.com/download/) and Docker.
 
- - For Windows and Mac users: install [Docker Desktop](https://www.docker.com/products/docker-desktop) (it includes Docker Compose)
- - For GNU/Linux users: install [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu) and [Docker Compose](https://docs.docker.com/compose/install/)
+#### New Operating Systems [recommended]:
+- For GNU/Linux install [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu) and [Docker Compose](https://docs.docker.com/compose/install/)
+- For macOS 10.12+ Sierra and newer version install [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac)
+- For Windows 10 install [Docker Desktop](https://www.docker.com/products/docker-desktop)
+
+#### Old Operating Systems:
+- For macOS older than 10.12 (before Sierra) [Docker Toolbox for Mac](https://docs.docker.com/toolbox/toolbox_install_mac/)
+- For Windows 7/8/8.1 install [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/)
+
 
 Before going further, make sure you have `docker` and `docker-compose` installed in your system by typing in a terminal:
 
