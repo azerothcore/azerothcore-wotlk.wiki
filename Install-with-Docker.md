@@ -141,7 +141,7 @@ Then your `docker-compose up` will automatically locate the `.env` with your cus
 
 - The `docker-compose stop` will stop your containers, but it won’t remove them.
 
-- The `docker-compose up` builds (re)creates, and starts your containers.
+- The `docker-compose up` builds, (re)creates, and starts your containers.
 
 - The `docker-compose` down command will stop your containers, but it also removes the stopped containers as well as any networks that were created.
 
