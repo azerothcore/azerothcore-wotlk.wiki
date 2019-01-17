@@ -5,6 +5,10 @@ Installing AzerothCore using Docker is a simplified procedure that has several b
 - You don't need to install many dependencies (forget about _visual studio_, _cmake_, _mysql_, etc.. they are **NOT** required)
 - There are many other [benefits when using Docker](https://www.google.com/search?q=docker+benefits)
 
+_AzerothCore running on macOS with Docker_
+![AzerothCore on macOS using Docker](https://user-images.githubusercontent.com/75517/51341229-2089e980-1a91-11e9-8d06-ebd5897552d4.png)
+
+
 ## Software requirements
 
 The only requirements are [git](https://git-scm.com/download/) and Docker.
@@ -113,6 +117,6 @@ First of all, type `docker-compose ps` to know the name of your worldserver cont
 
 **To attach**: open a new terminal tab and type `docker attach azerothcore-wotlk_ac-worldserver_1`
 
-**To detach**: open a new terminal tab and press `ctr+p` and `ctrl+q`.
+**To detach**: press `ctr+p` and `ctrl+q`.
 
 Do **NOT** try to detach using `ctrl+c` or you will kill your worldserver process!
