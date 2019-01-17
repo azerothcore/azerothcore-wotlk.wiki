@@ -1,3 +1,11 @@
+Welcome to the AzerothCore Docker guide!
+
+- [Introduction](#Introduction)
+- [Setup guide](#Setup)
+- [FAQ](#Faq)
+
+# Introduction
+
 Installing AzerothCore using Docker is a simplified procedure that has several benefits:
 
 - It's very easy! Docker will do all the dirty work for you.
@@ -8,6 +16,23 @@ Installing AzerothCore using Docker is a simplified procedure that has several b
 _AzerothCore running on macOS with Docker_
 ![AzerothCore on macOS using Docker](https://user-images.githubusercontent.com/75517/51341229-2089e980-1a91-11e9-8d06-ebd5897552d4.png)
 
+#### Memory usage
+
+The total amount of RAM when running all AzerothCore docker containers is **less than 2 GB** with no players online.
+
+This is an example of a fresh, empty AzerothCore server running with Docker on macOS:
+
+![AzerothCore Containers Memory](https://user-images.githubusercontent.com/75517/51341568-f258d980-1a91-11e9-9cc1-121591477910.png)
+
+When used on GNU/Linux system, the amount of memory used by Docker is even less.
+
+#### Docker containers vs Virtual machines
+
+Usind Docker will have the same benefits as using virtual machines, but with much less overhead:
+
+![Docker containers vs Virtual machines](https://user-images.githubusercontent.com/75517/51078179-d4fec680-16b1-11e9-8ce6-87b5053f55dd.png)
+
+# Setup
 
 ## Software requirements
 
