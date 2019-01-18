@@ -38,8 +38,7 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 
 #### 1) First method (easy and quick):
 ```
-git branch my_pull_request
-git checkout my_pull_request
+git branch -b my_pull_request
 git pull origin pull/???/head
 ```
 
