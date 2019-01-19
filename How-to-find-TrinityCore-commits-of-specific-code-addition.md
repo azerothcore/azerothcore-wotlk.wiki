@@ -2,11 +2,13 @@ Sometimes we need to import something from TrinityCore, for example we see an ex
 
 How to do that:
 
-**1)** Clone a [3.3.5 TrinityCore](https://github.com/TrinityCore/TrinityCore/tree/3.3.5) and open it with [Visual Studio Code](https://code.visualstudio.com/) or any other IDE that has **annotate** feature (e.g. IntellIJ and similar).
+**1)** Clone a [3.3.5 TrinityCore](https://github.com/TrinityCore/TrinityCore/tree/3.3.5) and open it with [Visual Studio Code](https://code.visualstudio.com/) or any other IDE that has **annotate** feature.
 
-If using Visual Studio Code, you can install the [Annotator](https://github.com/ryu1kn/vscode-annotator) plugin.
+- If using Visual Studio Code, you can install the [Annotator](https://github.com/ryu1kn/vscode-annotator) plugin.
 
-If using CLion (or other IntelliJ-based IDE) the annotator feature is there by default.
+- If using CLion (or other IntelliJ-based IDE) the annotator feature is there by default.
+
+- If using another IDE, google your IDE name + "annotate".
 
 **2)** Go to the target file or line
 
