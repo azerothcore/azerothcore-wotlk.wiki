@@ -81,6 +81,8 @@ Put your data files into the `docker/worldserver/data/` folder that is inside `a
 
 ## Installation
 
+Inside your terminal (if you use Windows, use git bash), run the following commands.
+
 **1) Generate your server configuration files:**
 
 ```
