@@ -6,21 +6,31 @@ How to do that:
 
 If using Visual Studio Code, you can install the [Annotator](https://github.com/ryu1kn/vscode-annotator) plugin.
 
+If using CLion (or other IntelliJ-based IDE) the annotator feature is there by default.
+
 **2)** Go to the target file or line
 
-**3)** Press CTRL+SHIFT+P (or CMD+SHIFT+P if macOS) and type Annotator
+**3)** Use the Annotator
+
+#### Under CLion or other IntelliJ-based
+
+Right click on the line number and select "Annotate".
+
+#### Under Visual Studio Code
+
+Press CTRL+SHIFT+P (or CMD+SHIFT+P if macOS) and type Annotator
 
 ![](https://user-images.githubusercontent.com/75517/50727622-af0b7c00-111d-11e9-8423-1c42bc89a297.png)
 
-**4)** Choose "Annotate the current file...", it will open something like this:
+Choose "Annotate the current file...", it will open something like this:
 
 ![](https://user-images.githubusercontent.com/75517/50727632-c9ddf080-111d-11e9-9bd0-9e3673bcd93b.png)
 
-**5)** Go with the mouse over the line of the change that you want to spot the commit of
+ Go with the mouse over the line of the change that you want to spot the commit of
 
 ![](https://user-images.githubusercontent.com/75517/50727642-0873ab00-111e-11e9-9c5c-aaf166adb972.png)
 
-**6)** Copy the commit hash and paste on:
+**4)** Copy the commit hash and paste on:
 
 https://github.com/TrinityCore/TrinityCore/commit/PASTE-THE-COMMIT-HASH-HERE
 
