@@ -14,6 +14,8 @@ Install on your System:
 
 Other:
 
+* [[FAQ|FAQ]]
+
 * [[Create Accounts|Creating-Accounts]]
 
 * [[How to contribute (report issues, test or create pull requests, edit wiki)|Contribute]]
