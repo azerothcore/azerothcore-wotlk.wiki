@@ -74,7 +74,7 @@ Remember to:
 
 Do you have anything to share with the community? Do you feel like some information could be useful to someone else (or to yourself in the future)? Have you solved a problem that took a while to figure out?
 
-Ask a question on StackOverflow and then answer it! Is it allowed? Yes it is! Read this:
+Ask a question on StackOverflow and then **answer it yourself**! Is it allowed? Yes it is! Read this:
 
 https://stackoverflow.com/help/self-answer
 
