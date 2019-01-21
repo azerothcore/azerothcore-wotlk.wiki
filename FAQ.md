@@ -1,12 +1,11 @@
-#### 1 - Why is AzerothCore is using more ram than TrinityCore?
-
-AzerothCore is based on SunwellCore (a fork from TC). SunwellCore was a public server with 4000 players online and they made sure their core could handle that amount of player easily. Reading data from the ram is much faster than reading from the hard disk (there are entire systems based on this principle). That's one of the reason there is a bigger ram usage.
-
-#### 2 - How can I contribute? I am not a developer, I know nothing useful.
+#### 1 - How can I contribute? I am not a developer, I know nothing useful.
 
 - You can help us by testing our [Pull Requests](https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute#how-to-test-a-pull-request), and participating on the github issues' discussions. You can also provide support when you can in our discord, on the popular [stackoverflow](https://stackoverflow.com/questions/tagged/azerothcore) and on other emulation forums (ac-web.org for example).
 - If you're a developer, check out this page: https://github.com/azerothcore/azerothcore-wotlk/wiki/Contribute
 
+#### 2 - Why is AzerothCore using more ram than TrinityCore?
+
+AzerothCore is based on SunwellCore (a fork from TC). SunwellCore was a public server with 4000 players online and they made sure their core could handle that amount of player easily. Reading data from the ram is much faster than reading from the hard disk (there are entire systems based on this principle). That's one of the reason there is a bigger ram usage.
 ## ERRORS
 
 1) Mysql has gone away
