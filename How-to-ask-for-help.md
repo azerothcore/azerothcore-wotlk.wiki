@@ -8,7 +8,7 @@ We just want you to ask for support in the **proper way**. Please read this docu
 
 ### Why is the "proper way" so important?
 
-Most of the questions asked by users are repetitive. So we need an efficient way to handle all the support requests. We use StackOverflow for support questionsand GitHub for bug reports.
+Most of the questions asked by users are repetitive. So we need an efficient way to handle all the support requests. We use StackOverflow for support questions and GitHub for bug reports.
 
 Sounds complicated? Not at all! **Just keep reading**.
 
