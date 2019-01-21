@@ -16,7 +16,7 @@ Sounds complicated? Not at all! **Just keep reading**.
 
 A game feature (e.g. spell/quest/talent/etc..) doesn't work as it is supposed to?
 
-Congratulations! You've just found a bug, please search among the [existing issues](https://github.com/azerothcore/azerothcore-wotlk/issues). There is a good chance that someone else has already reported the same bug that you found, in such case you can "confirm" it by leaving a comment.
+Congratulations! You've just found a bug, please search among the [existing issues](https://github.com/azerothcore/azerothcore-wotlk/issues). There is a good chance that someone else has already reported the same bug that you found, in such case we kindly ask to you to "confirm" it by leaving a comment.
 
 Example:
 ![AzerothCore example issue search](https://user-images.githubusercontent.com/75517/51130957-9b9f9580-182e-11e9-8f7f-11aa5d7b6d67.png)
