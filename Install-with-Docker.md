@@ -16,6 +16,10 @@ Installing AzerothCore using Docker is a simplified procedure that has several b
 _AzerothCore running on macOS with Docker_
 ![AzerothCore on macOS using Docker](https://user-images.githubusercontent.com/75517/51341229-2089e980-1a91-11e9-8d06-ebd5897552d4.png)
 
+_AzerothCore running on Windows 10 with Docker_
+![AzerothCore on Windows 10 with Docker](https://user-images.githubusercontent.com/75517/51561998-966ec600-1e80-11e9-939e-d522c71de459.png)
+
+
 #### Memory usage
 
 The total amount of RAM when running all AzerothCore docker containers is **less than 2 GB** with no players online.
