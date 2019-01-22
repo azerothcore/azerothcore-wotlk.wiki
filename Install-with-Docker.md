@@ -154,6 +154,10 @@ First of all, type `docker-compose ps` to know the name of your worldserver cont
 
 **To attach**: open a new terminal tab and type `docker attach azerothcore-wotlk_ac-worldserver_1`
 
+Note for Windows users: using git bash on Windows you have to prefix this command with `winpty`. Example:
+
+`winpty docker attach azerothcore-wotlk_ac-worldserver_1`
+
 **To detach**: press `ctr+p` and `ctrl+q`.
 
 Do **NOT** try to detach using `ctrl+c` or you will kill your worldserver process!
