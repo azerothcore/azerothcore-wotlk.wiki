@@ -31,7 +31,14 @@ If after searching for an existing issue report, you didn't find any, then you s
 - Are you trying to do something like implementing a new feature, fixing a bug, etc... ?
 - Do you have questions about C++ or SQL code that is related with AzerothCore or other AC custom modules?
 
-this kind of questions are considered support questions. **Read below**
+this kind of questions are considered support questions, and are handled via [StackOverflow](https://stackoverflow.com/questions/tagged/azerothcore). **Read below**
+
+### Do I need to register in StackOverflow?
+
+Not necessarily! If you have a Google or a Facebook account, you can already log in [StackOverflow](https://stackoverflow.com/questions/tagged/azerothcore) (click the Log in button on the top-right corner of the website).
+
+![image](https://user-images.githubusercontent.com/75517/51560794-d84e3b00-1e85-11e9-8510-6f1dd0b33d18.png)
+
 
 ### Search among the existing questions
 
