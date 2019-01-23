@@ -11,6 +11,7 @@ Installing AzerothCore using Docker is a simplified procedure that has several b
 - It's very easy! Docker will do all the dirty work for you.
 - It can be done in all operating systems where Docker is available (including **Windows**, **GNU/Linux**, **macOS**)
 - You don't need to install many dependencies (forget about _visual studio_, _cmake_, _mysql_, etc.. they are **NOT** required)
+- Forget about platform-specific bugs. When using Docker, AzerothCore will always run in **Linux-mode**. 
 - There are many other [benefits when using Docker](https://www.google.com/search?q=docker+benefits)
 
 _AzerothCore running on macOS with Docker_
