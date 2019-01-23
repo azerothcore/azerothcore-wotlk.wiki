@@ -14,4 +14,4 @@ AzerothCore is based on SunwellCore (a fork from TC). SunwellCore was a public s
 
 #### 1 - Mysql has gone away
 
-Change the max packet size in your mysql configuration (and report on our github which SQL file is to be incriminated).
+Change the max packet size in your mysql configuration (and report on our github which SQL file is to be incriminated). Check this https://stackoverflow.com/search?q=2006+-+MySQL+server+has+gone+away
