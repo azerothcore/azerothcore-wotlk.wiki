@@ -10,3 +10,5 @@ The `staging` branch:
 if you have a test server where you play just for fun, to try new things or do any kind of experiment, then you can use the staging branch and help the project to find bugs _before_ they even get to master.
 
 If you open an issue report with a bug that you've found in the `staging` branch, remember to mention in the report that you are using `staging` and not `master`.
+
+The staging branch is **not** meant to be used for changes that are straightforward to be tested, even if they are important changes.
