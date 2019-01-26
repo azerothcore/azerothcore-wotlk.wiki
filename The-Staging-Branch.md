@@ -4,7 +4,7 @@ However, some PRs can be hard to test. For example when a PR contains changes th
 
 The `staging` branch:
 
-- [TODO] is always updated with the latest master branch
+- is always updated with the latest master branch
 - contains extra changes that will be eventually added to the master branch
 
 if you have a test server where you play just for fun, to try new things or do any kind of experiment, then you can use the staging branch and help the project to find bugs _before_ they even get to master.
