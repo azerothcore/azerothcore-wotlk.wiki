@@ -173,7 +173,7 @@ Follow these instructions: [Database Setup](Database-Setup).
 ### Configure your auth.realmlist table
 
 In the `auth` database, you must fill the `realmlist` table with your connection info.
-It must corresponds with your configuration file (for realmid, flag and realmzone).
+It must correspond with your configuration file (for realmid, flag and realmzone).
 
 	Address: 127.0.0.1 OR <Your LOCAL NETWORK ip>  OR <Your PUBLIC NETWORK ip>
 	Port :	worldserver port
