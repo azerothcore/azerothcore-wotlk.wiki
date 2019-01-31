@@ -68,9 +68,10 @@ cmake ../ -DCMAKE_INSTALL_PREFIX=/home/youruser/azeroth-server/ -DTOOLS=0 -DSCRI
 
 Then, replacing `4` with the number of threads that you want to execute, type:
 
-`make -j 4`
-
-`make install`
+```
+make -j 4
+make install
+```
 
 ### Compiling on Windows
 
