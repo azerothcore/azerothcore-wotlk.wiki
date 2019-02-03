@@ -24,7 +24,10 @@ You need to:
 It is typical to create and clone your own fork of AzerothCore if you are also a developer.
 If that is your case, then you have to 
 
-- add the main AzerothCore remote using `git remote add upstream https://github.com/azerothcore/azerothcore-wotlk.git`
+- add the main AzerothCore remote using:
+```
+git remote add upstream https://github.com/azerothcore/azerothcore-wotlk.git
+```
 - replace `origin` with `upstream` in all commands listed below
 
 ## Get the PR code to be tested
