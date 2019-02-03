@@ -12,13 +12,17 @@ Install on your System:
 
 * [[Update your core|Update]]
 
+Contributing:
+
+* [[How to contribute |Contribute]]
+
+* [[How to test a PR|How-to-test-a-PR]]
+
 Other:
 
 * [[FAQ|FAQ]]
 
 * [[Create Accounts|Creating-Accounts]]
-
-* [[How to contribute (report issues, test or create pull requests, edit wiki)|Contribute]]
 
 * [[Dealing with SQL files|Dealing-with-SQL-files]]
 
