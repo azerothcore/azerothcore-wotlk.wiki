@@ -33,65 +33,9 @@ If **(and only if)** the bug hasn't been reported yet, you can [open an issue](h
 - the **core revision (commit hash)** of the AzerothCore you are running on, **do not write just "latest version"** even if you have just updated your core
 - if it is about a build problem, it would be useful to know also your **operating system** and **compiler version**
 
-
 ## How to test a Pull Request
 
-#### 1) First method (easy and quick):
-```
-git checkout -b my_pull_request
-git pull origin pull/???/head
-```
-
-Replace:
-- `my_pull_request` by an arbitrary name of your choice to identify the branch
-- `???` by the Pull Request's number (it can be found in the URL, example for https://github.com/azerothcore/azerothcore-wotlk/pull/928 --> `git pull origin pull/928/head`).
-
-***Note**: if you get an error `fatal: Couldn't find remote ref pull/??/head`, it means you must change the name of your remote, so the command would be `git pull my_remote pull/???/head`, in fact you can simply replace `origin` with the repository url like `git pull https://github.com/azerothcore/azerothcore-wotlk/ pull/???/head`*
-
-**What does it do?**
-
-This creates a new branch `my_pull_request_branch`, then it switches to that branch, then it downloads the pull request into that branch.
-
-After that, you can compile and import the database changes, and once you have done your tests, you can switch back to your `master` branch with `git checkout master`.
-
-***Note**: You can also do all your testings in the same branch. This branch can be deleted safely anyway.*
-
-#### 2) Second method:
-
-***WARNING:** This method will switch your core to a copy of the PR author's branch, which means testing old Pull Requests equals testing an old AzerothCore.*
-
-Open the PR web page picking it from the [list](https://github.com/azerothcore/azerothcore-wotlk/pulls).
-Just below the title there is such a label:
-
-> Someuser wants to merge X commits into azerothcore:master from **someuser**:**branch-name**
-
-Now open your terminal and move to the AzerothCore source clone.
-
-Replacing **someuser** and **branch-name** with the ones you've seen via web, type:
-
-```
-git remote add someuser https://github.com/SOMEUSER/azerothcore-wotlk.git
-git fetch someuser
-git checkout -b someuser_branch-name  someuser/branch-name
-```
-
-this way you've just created and switched to a new local branch named **_someuser_branch-name_** which contains the PR changes.
-
-You can now recompile your core, test the PR and give your feedback about it.
-
-To switch back to the master branch, just type:
-
-`git checkout master`
-
-------
-***Note:** To test a Pull Request from another repository (a module for example), replace:*
-
-`git remote add someuser https://github.com/SOMEUSER/azerothcore-wotlk.git`
-
-With:
-
-`git remote add someuser https://github.com/SOMEUSER/MODULE_NAME.git`
-
+- Read [How to test a PR](https://github.com/azerothcore/azerothcore-wotlk/wiki/How-to-test-a-PR).
 
 ## How to create a Pull Request
 
