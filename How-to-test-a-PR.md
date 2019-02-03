@@ -27,7 +27,7 @@ If that is your case, then you have to
 - add the main AzerothCore remote using `git remote add upstream https://github.com/azerothcore/azerothcore-wotlk.git`
 - replace `origin` with `upstream` in all commands listed below
 
-## How to test a PR
+## Get the PR code to be tested
 
 - Open a terminal and move to the directory of your AzerothCore sources, for example using `cd azerothcore-wotlk`.
 
@@ -43,3 +43,15 @@ If that is your case, then you have to
 ```git checkout -b pr-XXXX```
 
 ```git pull origin pull/XXXX/head```
+
+The commands above will create a new local branch called `pr-XXXX` which will contain all the changes that need to be tested.
+
+## Recompile your core
+
+TODO
+
+## Update your DB
+
+TODO
+
+- update your DB by applying the sql files located under 
