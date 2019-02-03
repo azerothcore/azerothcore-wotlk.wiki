@@ -80,3 +80,42 @@ then to launch the server you have to destroy and recreate the containers using 
 -----
 
 To make sure you are correctly running your server with the PR, check the date and branch name in the output of the `server info` command. They should match with the PR.
+
+Now log in game and do your tests!
+
+## What needs to be tested?
+
+Instructions about what needs to be tested in the scope of a PR should be provided by the PR's author in the PR description. If that is not the case, feel free to leave a comment in the PR description asking for testing istructions.
+
+For advanced users: you can also have a look at what has actually been changed in the PR and decide yourself what to test. Sometimes it's good to have a different point of view! Just make sure you describe what you have tested in your report.
+
+## Reporting your test results
+
+It is important to report your test results by leaving a comment **in the PR page**.
+
+You should write:
+
+- what you have tested
+- do the things that you've tested work as intented?
+- sometimes you may also want to specify how things worked **before** and **after** the PR
+- please insert as many details as possible
+- you can also insert screenshot or videos
+
+## Examples of good testing reports
+
+![image](https://user-images.githubusercontent.com/75517/52176856-1702c000-27b9-11e9-9030-48fe01669247.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176862-3bf73300-27b9-11e9-8852-51624d882ccd.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176828-980d8780-27b8-11e9-9fcc-071d64176022.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176837-becbbe00-27b8-11e9-9b42-94a9521b6647.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176842-cee39d80-27b8-11e9-97e6-25f272a346bd.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176846-ea4ea880-27b8-11e9-9497-919cec1e22ff.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176849-02262c80-27b9-11e9-927f-687dcc43cb26.png)
+
+![image](https://user-images.githubusercontent.com/75517/52176867-44e80480-27b9-11e9-9f43-070e4edcb77d.png)
+
