@@ -46,12 +46,34 @@ If that is your case, then you have to
 
 The commands above will create a new local branch called `pr-XXXX` which will contain all the changes that need to be tested.
 
-## Recompile your core
+## Update your local server to apply the changes
 
-TODO
+Now you simply need to update your local server with the new changes. The procedure is analogue to a normal server update.
 
-## Update your DB
+Basically you need to **recompile your sources** and **update the DB**.
 
-TODO
+### Using traditional setup
 
-- update your DB by applying the sql files located under 
+If you are using the traditional setup, you have to recompile following the steps of the [3) Compiling](https://github.com/azerothcore/azerothcore-wotlk/wiki/Installation#3-compiling) from the main setup guide.
+
+You also need to update your DB. You can use the DB assembler to do that, but usually it's quicker to just manually importing the pending sql file(s) that the PR includes. Such file(s) are located under `data/sql/updates/pending_db_*`.
+
+**Tip**: typically a PR consists of one new world update file located under `data/sql/updates/pending_db_world`. You can check which files have been added to spot any added sql files going to the "Files changed" tab of the PR page:
+
+![image](https://user-images.githubusercontent.com/75517/52176720-ea4da900-27b6-11e9-8459-d58adf7fd50c.png)
+
+Then start the server just the way you always do.
+
+### Using Docker setup
+
+If you are using the Docker setup, you can simply trigger the recompilation by running:
+
+```./bin/acore-docker-build```
+
+then to launch the server you have to destroy and recreate the containers using `docker-compose down` and `docker-compose up`.
+
+**Note**: this will also automatically update your DB.
+
+-----
+
+To make sure you are correctly running your server with the PR, check the date and branch name in the output of the `server info` command. They should match with the PR.
