@@ -4,7 +4,7 @@ At AzerothCore we care about game quality and stability. Because of this, **we d
 
 This allow us to properly **review and test** any change before it gets into production environments. Everyone who is able to install AzerothCore is also able to contribute by testing PRs. This guide will explain how to do it.
 
-The more users help us with testing the PRs, the bigger will be our development activity in terms of speed and quality.
+The more users help us with testing the PRs, the better will be our development activity in terms of speed and quality.
 
 ## What PRs need to be tested?
 
