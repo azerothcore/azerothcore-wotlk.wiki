@@ -36,6 +36,7 @@ git remote add upstream https://github.com/azerothcore/azerothcore-wotlk.git
 
 ![image](https://user-images.githubusercontent.com/75517/52176403-b6708480-27b2-11e9-93b0-9f3d3232e817.png)
 
+- Here we assume that you are starting from a clean, updated `master` branch. You can verify which branch you are in by typing `git checkout`. If you are not in master already, go back to master using `git checkout master`. While you're here, you can also `git pull` to make sure you have the latest master. And remember, **never add custom changes to the master branch** (always create a new, separate branch if you have to).
 
 - Check the ID of the PR that you want to test, it will appear in the URL and title of the PR. For example the ID of this PR is **1383**:  [https://github.com/azerothcore/azerothcore-wotlk/pull/1383](https://github.com/azerothcore/azerothcore-wotlk/pull/1383)
 
@@ -48,6 +49,8 @@ git remote add upstream https://github.com/azerothcore/azerothcore-wotlk.git
 ```git pull origin pull/XXXX/head```
 
 The commands above will create a new local branch called `pr-XXXX` which will contain all the changes that need to be tested.
+
+The terminal might prompt an editor (usually `nano`) that asks to save the merge commit message. Just save the changes and exit the editor. If the editor is `nano`, you can do it by simply using `CTRL+O` and `ENTER` to save then `CTRL+X` to exit.
 
 ## Update your local server to apply the changes
 
