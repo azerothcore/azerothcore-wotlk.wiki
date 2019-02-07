@@ -13,6 +13,10 @@ AzerothCore is based on SunwellCore (a fork from TC). SunwellCore was a public s
 
 You can open a bounty and if developers are interested by the job, they might do it. Read this: https://github.com/azerothcore/azerothcore-wotlk/wiki/Bountysource
 
+#### 4 - I have an issue, where can I get help?
+
+Read this carefully: https://github.com/azerothcore/azerothcore-wotlk/wiki/How-to-ask-for-help
+
 
 ## COMMON ERRORS
 
