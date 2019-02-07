@@ -9,6 +9,10 @@
 
 AzerothCore is based on SunwellCore (a fork from TC). SunwellCore was a public server with 4000 players online and they made sure their core could handle that amount of player easily. Reading data from the ram is much faster than reading from the hard disk (there are entire systems based on this principle). That's one of the reason there is a bigger ram usage.
 
+#### 3 - I want this fixed or this feature or this module. How can I proceed?
+
+You can open a bounty and if developers are interested by the job, they might do it. Read this: https://github.com/azerothcore/azerothcore-wotlk/wiki/Bountysource
+
 
 ## COMMON ERRORS
 
