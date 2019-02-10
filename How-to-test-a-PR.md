@@ -72,7 +72,7 @@ You also need to update your DB. You can use the DB assembler to do that, but us
 
 **Tip**: typically a PR consists of one new world update file located under `data/sql/updates/pending_db_world`. You can check which files have been added to spot any added sql files going to the "Files changed" tab of the PR page:
 
-![image](https://user-images.githubusercontent.com/75517/52176720-ea4da900-27b6-11e9-8459-d58adf7fd50c.png)
+![File Changes](https://user-images.githubusercontent.com/75517/52176720-ea4da900-27b6-11e9-8459-d58adf7fd50c.png)
 
 Then start the server just the way you always do.
 
