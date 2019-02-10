@@ -17,6 +17,7 @@ Contributing:
 * [[How to contribute |Contribute]]
 
 * [[How to test a PR|How-to-test-a-PR]]
+* [[How to test DB-only changes|How-to-test-DB-only-changes]]
 
 Other:
 
