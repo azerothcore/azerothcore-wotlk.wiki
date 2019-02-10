@@ -19,6 +19,12 @@ You need to:
 - have AzerothCore installed in your system (either using the [traditional setup](https://github.com/AzerothCore/azerothcore-wotlk/wiki/Installation) or the [Docker setup](https://github.com/azerothcore/azerothcore-wotlk/wiki/Install-with-Docker)).
 - have a GitHub account, you can [register one here](https://github.com/join) for free.
 
+### What if the PR has only DB changes?
+
+Some PRs have only database changes (no C++ changes). If that's the case, there is a [simplified procedure to test such changes](https://github.com/azerothcore/azerothcore-wotlk/wiki/How-to-test-DB-only-changes).
+
+If you're not sure, just keep reading here and do the traditional PR test which will work for all kind of PRs.
+
 ### Notes who cloned a fork of AzerothCore instead of the main repo:
 
 It is typical to create and clone your own fork of AzerothCore if you are also a developer.
