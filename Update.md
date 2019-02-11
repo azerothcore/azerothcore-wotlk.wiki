@@ -18,7 +18,7 @@ For example, in Linux/Mac you just have to `cd build;` and run `make -j 4; make 
 
 You need to import the **new** sql update files (located at https://github.com/azerothcore/azerothcore-wotlk/tree/master/data/sql/updates) to each database.
 
-To automated this process you can use the db-assembler bash script `bash apps/db_assembler/db_assembler.sh`.
+To automate this process you can use the db-assembler bash script `bash apps/db_assembler/db_assembler.sh`.
 
 ![](https://user-images.githubusercontent.com/75517/50738699-6912ee80-11d7-11e9-95ea-667baa0bda70.png)
 
