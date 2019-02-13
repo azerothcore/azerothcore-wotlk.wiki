@@ -13,7 +13,7 @@ Next press Configue and then Generate.
 
 ### Now that you have the source compiled, you can proceed to the next step.
 
-3. Go to your AzerothCore build directory (E.g. AzerothCore335\build\bin\Release) and copy the following executable files to your World of Warcraft directory (E.g. D:\World of Warcraft 3.3.5a (no install))
+3. Go to your AzerothCore build directory (E.g. AzerothCore335\build\bin\Release) and copy the following files to your World of Warcraft directory (E.g. D:\World of Warcraft 3.3.5a (no install))
 * **ace.dll**
 * **mapextractor.exe**
 * **mmaps_generator.exe**
