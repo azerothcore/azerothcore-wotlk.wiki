@@ -2,7 +2,7 @@ This is the tutorial to upgrade any existing server from a version prior to the 
 
 **Note**: it is always recommended to backup your database before doing any update.
 
-### 1) Upgrade to last 2.0.0 commit
+### Step 1. Upgrade to last 2.0.0 commit
 
 You need first to update your server to this commit: https://github.com/azerothcore/azerothcore-wotlk/commit/1fc22a74088e235e78fa02decbaf0864899477d7
 
@@ -10,7 +10,7 @@ You need first to update your server to this commit: https://github.com/azerothc
 
 Now update your core and database as [you normally do](https://github.com/azerothcore/azerothcore-wotlk/wiki/Update).
 
-### 2) Upgrade to latest master
+### Step 2. Upgrade to latest master
 
 Update to latest master:
 
