@@ -6,7 +6,7 @@ This is the tutorial to upgrade any existing server from a version prior to the 
 
 You need first to update your server to this commit: https://github.com/azerothcore/azerothcore-wotlk/commit/1fc22a74088e235e78fa02decbaf0864899477d7
 
-`git checkout git checkout 1fc22a74088e235e78fa02decbaf0864899477d7`
+`git checkout 1fc22a74088e235e78fa02decbaf0864899477d7`
 
 Now update your core and database as [you normally do](https://github.com/azerothcore/azerothcore-wotlk/wiki/Update).
 
