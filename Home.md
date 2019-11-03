@@ -1,1 +1,0 @@
-Our wiki has been moved here: [http://www.azerothcore.org/wiki/](http://www.azerothcore.org/wiki/)
